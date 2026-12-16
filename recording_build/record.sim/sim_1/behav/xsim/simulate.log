@@ -1,0 +1,10 @@
+Warning: File tb_input.txt could not be opened
+on HDL file C:/Users/aless/FPGAs/course_project/recording_build/record.srcs/sim_1/imports/wip-w-both-filters/tb_iir_filter.vhd line 39
+Warning: File tb_expected.txt could not be opened
+on HDL file C:/Users/aless/FPGAs/course_project/recording_build/record.srcs/sim_1/imports/wip-w-both-filters/tb_iir_filter.vhd line 40
+Time resolution is 1 ps
+ERROR: File tb_input.txt is not open. Cannot call endfile on it
+Time: 50 ns  Iteration: 0  Process: /tb_iir_filter/line__38
+  File: C:/Users/aless/FPGAs/course_project/recording_build/record.srcs/sim_1/imports/wip-w-both-filters/tb_iir_filter.vhd
+
+HDL Line: C:/Users/aless/FPGAs/course_project/recording_build/record.srcs/sim_1/imports/wip-w-both-filters/tb_iir_filter.vhd:60

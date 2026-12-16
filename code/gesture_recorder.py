@@ -36,7 +36,7 @@ except ModuleNotFoundError as exc:
     trajectory = import_module("gesture_trajectory(1)")
 
 
-PORT = "COM10"
+PORT = "COM6"
 BAUD_RATE = 115200
 CLK_HZ = 250_000   # PL timestamp counter clock, as in iir_design.py
 SYNC = b"\xA5\x5A"

@@ -1,0 +1,8 @@
+0.7
+2020.2
+Jun 16 2026
+11:10:11
+C:/Users/aless/FPGAs/course_project/recording_build/record.sim/sim_1/behav/xsim/glbl.v,1773749341,verilog,,,,glbl,,axi_vip_v1_1_23;processing_system7_vip_v1_0_25;smartconnect_v1_0;xilinx_vip,,,,,,
+C:/Users/aless/FPGAs/course_project/recording_build/record.srcs/sim_1/imports/wip-w-both-filters/tb_iir_filter.vhd,1797421918,vhdl,,,,tb_iir_filter,,,,,,,,
+C:/Users/aless/FPGAs/course_project/recording_build/record.srcs/sources_1/imports/course project sources/iir_output/iir_coeffs_pkg.vhd,1797347510,vhdl,C:/Users/aless/FPGAs/course_project/recording_build/record.srcs/sources_1/imports/course project sources/wip-w-both-filters/iir_filter.vhd,,,iir_coeffs_pkg,,,,,,,,
+C:/Users/aless/FPGAs/course_project/recording_build/record.srcs/sources_1/imports/course project sources/wip-w-both-filters/iir_filter.vhd,1797421909,vhdl,C:/Users/aless/FPGAs/course_project/recording_build/record.srcs/sim_1/imports/wip-w-both-filters/tb_iir_filter.vhd,,,iir_filter,,,,,,,,

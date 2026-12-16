@@ -1,0 +1,7 @@
+verilog xil_defaultlib -i "../../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef" --include "C:/AMDDesignTools/2026.1/Vivado/data/xilinx_vip/include" --include "../../../../record.gen/sources_1/bd/design_1/ipshared/ec67/hdl" --include "../../../../record.gen/sources_1/bd/design_1/ipshared/df05/hdl" --include "../../../../record.gen/sources_1/bd/design_1/ipshared/f0b6/hdl/verilog" --include "../../../../record.gen/sources_1/bd/design_1/ipshared/00fe/hdl/verilog" \
+"../../../bd/design_1/sim/design_1.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
