@@ -37,6 +37,7 @@ except ModuleNotFoundError as exc:
 
 
 PORT = "COM6"
+# PORT = "COM10"  # For Karlis laptop
 BAUD_RATE = 115200
 CLK_HZ = 250_000   # PL timestamp counter clock, as in iir_design.py
 SYNC = b"\xA5\x5A"
