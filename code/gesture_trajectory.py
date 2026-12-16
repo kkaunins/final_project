@@ -2,7 +2,9 @@
 
 Assumes the IMU stays flat on a table and starts and ends at rest.
 Only XY translation and optional rotation around Z are reconstructed.
-The original CSV is only read.
+New CSVs include seq and store signed counts. Older ones store °/s and m/s².
+Use --stream raw, --stream iir or --stream fir. With no path, use the newest
+raw recording and locate its matching stream. Older combined CSVs still work.
 """
 
 import argparse
@@ -13,22 +15,56 @@ import numpy as np
 
 
 DATA_DIR = Path(__file__).parent / "gesture_data"
+STREAM_FOLDERS = {"raw": "gesture_data", "iir": "gesture_data_iir", "fir": "gesture_data_fir"}
 STATIONARY_DURATION = 0.25  # seconds at the beginning of the recording
 COMPENSATE_YAW = True      # use gz to correct in-plane rotation
 MOTION_THRESHOLD = 0.2     # m/s², minimum significant XY acceleration
 MOTION_PADDING = 0.1       # seconds retained before/after detected movement
 
+# LSM6DSO32 settings from the previous firmware. Adjust if the IMU ranges change.
+GYRO_DPS_PER_COUNT = 0.00875       # ±250 °/s
+ACC_MPS2_PER_COUNT = 0.000122 * 9.80665  # ±4 g
 
-def load_recording(filename):
+
+def physical_units(counts):
+    """Convert gx, gy, gz, ax, ay, az to °/s and m/s² for display only."""
+    return np.asarray(counts, dtype=float) * ([GYRO_DPS_PER_COUNT] * 3 + [ACC_MPS2_PER_COUNT] * 3)
+
+
+def file_stream(filename):
+    """Identify a split CSV from its enclosing dataset directory."""
+    for folder in Path(filename).resolve().parents:
+        for kind, name in STREAM_FOLDERS.items():
+            if folder.name == name:
+                return kind, folder
+    return "raw", None
+
+
+def load_recording(filename, stream=None):
+    filename = Path(filename).resolve()
+    source, folder = file_stream(filename)
+    stream = (stream or source).lower()
+    if stream not in STREAM_FOLDERS:
+        raise ValueError("Choose raw, iir or fir.")
+    if folder is not None and stream != source:
+        other = folder.with_name(STREAM_FOLDERS[stream]) / filename.relative_to(folder)
+        if other.is_file():
+            filename, source = other, stream
+        elif source != "raw":
+            raise ValueError(f"No matching {stream.upper()} file at {other}")
+    # Older combined CSVs store filtered channels with iir_ and fir_ prefixes.
+    prefix = "" if stream == source else stream + "_"
     data = np.genfromtxt(filename, delimiter=",", names=True)
     data = np.atleast_1d(data)
-    required = ("time", "gx", "gy", "gz", "ax", "ay", "az")
-    if data.dtype.names is None or any(ch not in data.dtype.names for ch in required):
-        raise ValueError(f"Expected CSV columns: {', '.join(required)}")
+    columns = [prefix + ch for ch in ("gx", "gy", "gz", "ax", "ay", "az")]
+    if not {"time", *columns}.issubset(data.dtype.names or ()):
+        raise ValueError(f"No matching {stream.upper()} CSV or columns for {filename.name}.")
 
     t = data["time"].astype(float)
-    gyro = np.column_stack([data[ch] for ch in ("gx", "gy", "gz")])
-    acc = np.column_stack([data[ch] for ch in ("ax", "ay", "az")])
+    channels = np.column_stack([data[ch] for ch in columns])
+    if "seq" in data.dtype.names or stream != "raw":
+        channels = physical_units(channels)
+    gyro, acc = channels[:, :3], channels[:, 3:]
     if len(t) < 3 or not all(np.isfinite(a).all() for a in (t, gyro, acc)):
         raise ValueError("Recording must contain at least three valid samples.")
     if np.any(np.diff(t) <= 0):
@@ -83,8 +119,9 @@ def reconstruct_trajectory(t, acc, gyro):
     return position
 
 
-def plot_trajectory(filename):
-    t, acc, gyro = load_recording(filename)
+def plot_trajectory(filename, stream=None):
+    stream = stream or file_stream(filename)[0]
+    t, acc, gyro = load_recording(filename, stream)
     position = reconstruct_trajectory(t, acc, gyro)
     x, y = position[:, 0], position[:, 1]
 
@@ -94,7 +131,8 @@ def plot_trajectory(filename):
     ax.scatter(x[-1], y[-1], color="tab:red", marker="x", label="End", zorder=3)
     ax.set_xlabel("Relative X displacement [m]")
     ax.set_ylabel("Relative Y displacement [m]")
-    ax.set_title(f"Approximate XY trajectory — {filename.name}\n{len(t)} samples, {t[-1]:.2f} s")
+    ax.set_title(f"Approximate XY trajectory ({stream.upper()}) — {filename.name}\n"
+                 f"{len(t)} samples, {t[-1]:.2f} s")
     ax.set_aspect("equal", adjustable="datalim")
     ax.grid()
     ax.legend()
@@ -105,6 +143,8 @@ def plot_trajectory(filename):
 def main():
     parser = argparse.ArgumentParser(description="Plot an approximate IMU trajectory.")
     parser.add_argument("file", nargs="?", type=Path, help="CSV recording (default: newest in gesture_data)")
+    parser.add_argument("--stream", type=str.lower, choices=("raw", "iir", "fir"),
+                        help="Choose the FPGA stream (default from folder, otherwise raw)")
     args = parser.parse_args()
     filename = args.file
     if filename is None:
@@ -113,7 +153,7 @@ def main():
             parser.error(f"No recordings found in {DATA_DIR}")
         filename = max(recordings, key=lambda path: path.stat().st_mtime_ns)
     try:
-        plot_trajectory(filename)
+        plot_trajectory(filename, args.stream)
     except (OSError, ValueError) as exc:
         parser.error(str(exc))
 

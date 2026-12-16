@@ -1,0 +1,22 @@
+{
+  "square_001.csv": "train",
+  "square_002.csv": "train",
+  "square_003.csv": "val",
+  "square_004.csv": "test",
+  "square_005.csv": "train",
+  "square_006.csv": "train",
+  "square_007.csv": "val",
+  "square_008.csv": "train",
+  "square_009.csv": "train",
+  "square_010.csv": "test",
+  "square_011.csv": "train",
+  "square_012.csv": "test",
+  "square_013.csv": "val",
+  "square_014.csv": "val",
+  "square_015.csv": "train",
+  "square_016.csv": "train",
+  "square_017.csv": "train",
+  "square_018.csv": "test",
+  "square_019.csv": "train",
+  "square_020.csv": "train"
+}

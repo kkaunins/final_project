@@ -1,0 +1,103 @@
+{
+  "fs": 102.45901639374108,
+  "training_rate_from_elapsed_time_Hz": 102.91563361580441,
+  "fc": 12.0,
+  "order": 14,
+  "method": "Hamming window, linear phase",
+  "selection": {
+    "taps": 15,
+    "delay_ms": 68.31999999980098,
+    "pass_max_abs_db": 0.8515001761723204,
+    "gain_at_fc_db": -3.009877227608718,
+    "stop_min_db": 34.247345759970926,
+    "firwin_edge_Hz": 14.983629155422612,
+    "meets_targets": true
+  },
+  "targets": {
+    "pass_edge_Hz": 8.0,
+    "max_deviation_dB": 1.0,
+    "stop_edge_Hz": 25.0,
+    "min_rejection_dB": 30.0
+  },
+  "float_taps": [
+    0.0005366733278585327,
+    -0.004614581514314603,
+    -0.01592868370119933,
+    -0.017634448575141872,
+    0.025474096423891146,
+    0.12631294668106588,
+    0.24032530431308816,
+    0.29105738608950416,
+    0.24032530431308816,
+    0.12631294668106588,
+    0.025474096423891146,
+    -0.017634448575141872,
+    -0.01592868370119933,
+    -0.004614581514314603,
+    0.0005366733278585327
+  ],
+  "coefficients": [
+    35,
+    -302,
+    -1044,
+    -1156,
+    1669,
+    8278,
+    15750,
+    19076,
+    15750,
+    8278,
+    1669,
+    -1156,
+    -1044,
+    -302,
+    35
+  ],
+  "coefficient_bits": 18,
+  "fractional_bits": 16,
+  "accumulator_bits": 33,
+  "bound_including_rounding": 2475458560,
+  "group_delay_samples": 7,
+  "group_delay_ms": 68.31999999980098,
+  "training_files": [
+    "square_001.csv",
+    "square_002.csv",
+    "square_005.csv",
+    "square_006.csv",
+    "square_008.csv",
+    "square_009.csv",
+    "square_011.csv",
+    "square_015.csv",
+    "square_016.csv",
+    "square_017.csv",
+    "square_019.csv",
+    "square_020.csv"
+  ],
+  "validation_files": [
+    "square_003.csv",
+    "square_007.csv",
+    "square_013.csv",
+    "square_014.csv"
+  ],
+  "unopened_tests": 4,
+  "validation_example": "square_003.csv",
+  "training_spectra": {
+    "gyro": {
+      "f95_Hz": 8.204725922155047,
+      "f99_Hz": 13.00749231561166,
+      "percent_at_or_below_fc": 98.70863421413482,
+      "percent_above_25": 0.18027338202395474
+    },
+    "accel": {
+      "f95_Hz": 12.207031250035559,
+      "f99_Hz": 37.621670082076804,
+      "percent_at_or_below_fc": 94.86912919166338,
+      "percent_above_25": 2.44003112500911
+    }
+  },
+  "fixed_point_checks": {
+    "peak_abs_accumulator": 626046903,
+    "clipped_values": 0,
+    "max_abs_error_counts": 0.5572933922844641
+  }
+}
