@@ -1,0 +1,20 @@
+{
+  "user": "user1",
+  "gesture": "square",
+  "orientation": "flat on table, X forward",
+  "odr_hz": 104,
+  "acc_fs_g": 4,
+  "gyro_fs_dps": 500,
+  "acc_g_per_lsb": 0.000122,
+  "gyro_dps_per_lsb": 0.0175,
+  "channels": [
+    "gx",
+    "gy",
+    "gz",
+    "ax",
+    "ay",
+    "az"
+  ],
+  "pl_clk_hz": 250000,
+  "csv_columns": "time[s, hardware], seq, ts_ticks, raw int16 counts"
+}
