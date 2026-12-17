@@ -1,0 +1,4 @@
+C:/Users/aless/FPGAs/course_project/inference_build/vitis_ws/inference_pfm/zynq_fsbl/build/CMakeFiles/fsbl.elf.dir
+C:/Users/aless/FPGAs/course_project/inference_build/vitis_ws/inference_pfm/zynq_fsbl/build/CMakeFiles/print_build_info.dir
+C:/Users/aless/FPGAs/course_project/inference_build/vitis_ws/inference_pfm/zynq_fsbl/build/CMakeFiles/edit_cache.dir
+C:/Users/aless/FPGAs/course_project/inference_build/vitis_ws/inference_pfm/zynq_fsbl/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,52 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'snn_accel'" level="0">
+<item name = "Date">Thu Dec 17 12:57:19 2026
+</item>
+<item name = "Version">2026.1 (Build 6493734 on Jun 16 2026)</item>
+<item name = "Project">snn_prj</item>
+<item name = "Solution">sol (Vivado IP Flow Target)</item>
+<item name = "Product family">zynq</item>
+<item name = "Target device">xc7z020-clg400-1</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">10.00 ns, 6.867 ns, 2.70 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">12303, 30095, 0.123 ms, 0.301 ms, 12304, 30096, no</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+<column name="grp_snn_accel_Pipeline_UNPACK_fu_1693">snn_accel_Pipeline_UNPACK, 258, 258, 2.580 us, 2.580 us, 0, 0, loop pipeline stp</column>
+<column name="grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711">snn_accel_Pipeline_VITIS_LOOP_155_13, 7, 7, 70.000 ns, 70.000 ns, 0, 0, loop pipeline stp</column>
+<column name="grp_snn_accel_Pipeline_IN_fu_1723">snn_accel_Pipeline_IN, 2, 9, 20.000 ns, 90.000 ns, 0, 0, loop pipeline stp</column>
+<column name="grp_snn_accel_Pipeline_REC_fu_1987">snn_accel_Pipeline_REC, 2, 68, 20.000 ns, 0.680 us, 0, 0, loop pipeline stp</column>
+<column name="grp_snn_accel_Pipeline_LIST_fu_2250">snn_accel_Pipeline_LIST, 66, 66, 0.660 us, 0.660 us, 0, 0, loop pipeline stp</column>
+<column name="grp_snn_accel_Pipeline_OUT_fu_2320">snn_accel_Pipeline_OUT, 2, 68, 20.000 ns, 0.680 us, 0, 0, loop pipeline stp</column>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- STEP">12032, 29824, 94 ~ 233, -, -, 128, no</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+</profile>

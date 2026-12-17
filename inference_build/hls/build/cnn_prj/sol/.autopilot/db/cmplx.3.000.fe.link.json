@@ -1,0 +1,138 @@
+{
+  "0": {
+    "basicblocks": 49,
+    "calls": "6 8 2",
+    "control_depth": 1,
+    "def_use_depth": 4,
+    "file": "cnn.cpp",
+    "fileloc": 54,
+    "instructions": 221,
+    "loads": {
+      "G": 1,
+      "L": 3,
+      "T": 3
+    },
+    "memory_accesses": 10,
+    "name": "cnn_accel",
+    "stores": {
+      "G": 1,
+      "L": 2,
+      "T": 2
+    },
+    "total_instructions": 1058
+  },
+  "1": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "cnn.pp.0.cpp",
+    "fileloc": 0,
+    "instructions": 7681,
+    "memory_accesses": 0,
+    "name": "__cxx_global_var_init.1",
+    "total_instructions": 138241
+  },
+  "2": {
+    "basicblocks": 47,
+    "calls": "",
+    "control_depth": 3,
+    "def_use_depth": 6,
+    "file": "cnn.cpp",
+    "fileloc": 22,
+    "instructions": 143,
+    "loads": {
+      "L": 6
+    },
+    "memory_accesses": 10,
+    "name": "conv<32, 32, 3, 2, 1, 64, 32>",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 187
+  },
+  "3": {
+    "basicblocks": 1,
+    "calls": "4 1 5 7",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "cnn.pp.0.cpp",
+    "fileloc": 0,
+    "instructions": 5,
+    "memory_accesses": 0,
+    "name": "",
+    "total_instructions": 338697
+  },
+  "4": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "cnn.pp.0.cpp",
+    "fileloc": 0,
+    "instructions": 1441,
+    "memory_accesses": 0,
+    "name": "__cxx_global_var_init",
+    "total_instructions": 25921
+  },
+  "5": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "cnn.pp.0.cpp",
+    "fileloc": 0,
+    "instructions": 9217,
+    "memory_accesses": 0,
+    "name": "__cxx_global_var_init.2",
+    "total_instructions": 165889
+  },
+  "6": {
+    "basicblocks": 47,
+    "calls": "",
+    "control_depth": 3,
+    "def_use_depth": 6,
+    "file": "cnn.cpp",
+    "fileloc": 22,
+    "instructions": 143,
+    "loads": {
+      "L": 6
+    },
+    "memory_accesses": 10,
+    "name": "conv<6, 16, 5, 2, 2, 256, 128>",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 187
+  },
+  "7": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "cnn.pp.0.cpp",
+    "fileloc": 0,
+    "instructions": 481,
+    "memory_accesses": 0,
+    "name": "__cxx_global_var_init.3",
+    "total_instructions": 8641
+  },
+  "8": {
+    "basicblocks": 47,
+    "calls": "",
+    "control_depth": 3,
+    "def_use_depth": 6,
+    "file": "cnn.cpp",
+    "fileloc": 22,
+    "instructions": 143,
+    "loads": {
+      "L": 6
+    },
+    "memory_accesses": 10,
+    "name": "conv<16, 32, 5, 2, 2, 128, 64>",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 187
+  }
+}

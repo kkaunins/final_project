@@ -1,0 +1,156 @@
+{
+    "1": {
+        "name": "snn_accel_Pipeline_OUT",
+        "file": "..\/snn\/snn.cpp",
+        "fileloc": "137",
+        "instructions": "78",
+        "total_instructions": "78",
+        "calls": "",
+        "basicblocks": "4",
+        "memory_accesses": "19",
+        "control_depth": "1",
+        "def_use_depth": "1",
+        "loads": {
+            "G": "5",
+            "L": "12"
+        },
+        "stores": {
+            "L": "13"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "2": {
+        "name": "snn_accel_Pipeline_IN",
+        "file": "..\/snn\/snn.cpp",
+        "fileloc": "100",
+        "instructions": "726",
+        "total_instructions": "726",
+        "calls": "",
+        "basicblocks": "4",
+        "memory_accesses": "195",
+        "control_depth": "1",
+        "def_use_depth": "1",
+        "loads": {
+            "G": "64",
+            "L": "130"
+        },
+        "stores": {
+            "L": "130"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "3": {
+        "name": "snn_accel_Pipeline_LIST",
+        "file": "..\/snn\/snn.cpp",
+        "fileloc": "126",
+        "instructions": "91",
+        "total_instructions": "91",
+        "calls": "",
+        "basicblocks": "6",
+        "memory_accesses": "5",
+        "control_depth": "2",
+        "def_use_depth": "1",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "5"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "4": {
+        "name": "snn_accel_Pipeline_VITIS_LOOP_155_13",
+        "file": "..\/snn\/snn.cpp",
+        "fileloc": "154",
+        "instructions": "35",
+        "total_instructions": "35",
+        "calls": "",
+        "basicblocks": "4",
+        "memory_accesses": "5",
+        "control_depth": "1",
+        "def_use_depth": "1",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "4",
+            "T": "1"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "0": {
+        "name": "snn_accel",
+        "file": "snn.cpp",
+        "fileloc": "26",
+        "instructions": "1311",
+        "total_instructions": "3011",
+        "calls": "5 2 6 3 1 4",
+        "basicblocks": "28",
+        "memory_accesses": "0",
+        "control_depth": "0",
+        "def_use_depth": "4",
+        "loads": {
+            "G": "17",
+            "L": "232"
+        },
+        "stores": {
+            "L": "186"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "5": {
+        "name": "snn_accel_Pipeline_UNPACK",
+        "file": "..\/snn\/snn.cpp",
+        "fileloc": "51",
+        "instructions": "45",
+        "total_instructions": "45",
+        "calls": "",
+        "basicblocks": "4",
+        "memory_accesses": "10",
+        "control_depth": "1",
+        "def_use_depth": "1",
+        "loads": {
+            "L": "1",
+            "T": "2"
+        },
+        "stores": {
+            "G": "6",
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "6": {
+        "name": "snn_accel_Pipeline_REC",
+        "file": "..\/snn\/snn.cpp",
+        "fileloc": "109",
+        "instructions": "725",
+        "total_instructions": "725",
+        "calls": "",
+        "basicblocks": "4",
+        "memory_accesses": "195",
+        "control_depth": "1",
+        "def_use_depth": "1",
+        "loads": {
+            "G": "64",
+            "L": "130"
+        },
+        "stores": {
+            "L": "130"
+        },
+        "loops": {
+            "L": "1"
+        }
+    }
+}

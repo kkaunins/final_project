@@ -1,0 +1,429 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Thu Dec 17 13:32:08 2026
+| Host         : DESKTOP-BTRCADA running 64-bit major release  (build 9200)
+| Command      : report_drc -file design_1_wrapper_drc_routed.rpt -pb design_1_wrapper_drc_routed.pb -rpx design_1_wrapper_drc_routed.rpx
+| Design       : design_1_wrapper
+| Device       : xc7z020clg400-1
+| Speed File   : -1
+| Design State : Fully Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max checks: <unlimited>
+             Checks found: 75
++-----------+----------+------------------------+--------+
+| Rule      | Severity | Description            | Checks |
++-----------+----------+------------------------+--------+
+| DPIP-1    | Warning  | Input pipelining       | 70     |
+| DPOP-1    | Warning  | PREG Output pipelining | 2      |
+| DPOP-2    | Warning  | MREG Output pipelining | 2      |
+| RTSTAT-10 | Warning  | No routable loads      | 1      |
++-----------+----------+------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+DPIP-1#1 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_cnn_accel_Pipeline_FC_VITIS_LOOP_114_4_fu_1110/mac_muladd_8ns_8s_32s_32_4_1_U527/cnn_accel_mac_muladd_8ns_8s_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_cnn_accel_Pipeline_FC_VITIS_LOOP_114_4_fu_1110/mac_muladd_8ns_8s_32s_32_4_1_U527/cnn_accel_mac_muladd_8ns_8s_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#2 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7ns_6s_32s_32_4_1_U166/cnn_accel_mac_muladd_7ns_6s_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7ns_6s_32s_32_4_1_U166/cnn_accel_mac_muladd_7ns_6s_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#3 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U164/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U164/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#4 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U165/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U165/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#5 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U167/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U167/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#6 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U168/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U168/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#7 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U169/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U169/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#8 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U170/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U170/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#9 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U171/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U171/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#10 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U172/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U172/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#11 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U173/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U173/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#12 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U174/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U174/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#13 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U175/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U175/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#14 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U176/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U176/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#15 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U177/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U177/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#16 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U178/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U178/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#17 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U179/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U179/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#18 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U180/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U180/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#19 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U181/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U181/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#20 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U182/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U182/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#21 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U183/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U183/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#22 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U184/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U184/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#23 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U185/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U185/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#24 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U186/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U186/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#25 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U187/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U187/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#26 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U189/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U189/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#27 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U190/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U190/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#28 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U191/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U191/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#29 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U192/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U192/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#30 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U193/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U193/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#31 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U194/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U194/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#32 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U195/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_7s_7ns_32s_32_4_1_U195/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#33 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_8s_7ns_32s_32_4_1_U188/cnn_accel_mac_muladd_8s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_16_32_5_2_2_128_64_s_fu_650/mac_muladd_8s_7ns_32s_32_4_1_U188/cnn_accel_mac_muladd_8s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#34 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U329/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U329/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#35 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U330/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U330/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#36 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U331/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U331/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#37 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U332/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U332/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#38 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U333/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U333/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#39 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U334/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U334/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#40 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U335/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U335/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#41 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U337/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U337/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#42 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U338/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U338/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#43 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U340/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U340/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#44 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U341/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U341/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#45 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U342/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U342/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#46 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U344/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U344/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#47 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U345/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U345/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#48 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U346/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U346/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#49 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U347/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U347/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#50 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U348/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U348/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#51 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U350/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U350/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#52 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U353/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U353/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#53 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U355/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U355/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#54 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U357/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U357/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#55 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U358/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U358/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#56 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U359/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_7s_7ns_32s_32_4_1_U359/cnn_accel_mac_muladd_7s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#57 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_8s_7ns_32s_32_4_1_U336/cnn_accel_mac_muladd_8s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_8s_7ns_32s_32_4_1_U336/cnn_accel_mac_muladd_8s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#58 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_8s_7ns_32s_32_4_1_U339/cnn_accel_mac_muladd_8s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_8s_7ns_32s_32_4_1_U339/cnn_accel_mac_muladd_8s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#59 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_8s_7ns_32s_32_4_1_U343/cnn_accel_mac_muladd_8s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_8s_7ns_32s_32_4_1_U343/cnn_accel_mac_muladd_8s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#60 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_8s_7ns_32s_32_4_1_U349/cnn_accel_mac_muladd_8s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_8s_7ns_32s_32_4_1_U349/cnn_accel_mac_muladd_8s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#61 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_8s_7ns_32s_32_4_1_U351/cnn_accel_mac_muladd_8s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_8s_7ns_32s_32_4_1_U351/cnn_accel_mac_muladd_8s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#62 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_8s_7ns_32s_32_4_1_U352/cnn_accel_mac_muladd_8s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_8s_7ns_32s_32_4_1_U352/cnn_accel_mac_muladd_8s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#63 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_8s_7ns_32s_32_4_1_U354/cnn_accel_mac_muladd_8s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_8s_7ns_32s_32_4_1_U354/cnn_accel_mac_muladd_8s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#64 Warning
+Input pipelining  
+DSP design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_8s_7ns_32s_32_4_1_U356/cnn_accel_mac_muladd_8s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg input design_1_i/cnn_accel_0/U0/grp_conv_32_32_3_2_1_64_32_s_fu_815/mac_muladd_8s_7ns_32s_32_4_1_U356/cnn_accel_mac_muladd_8s_7ns_32s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#65 Warning
+Input pipelining  
+DSP design_1_i/fir_filter_0/U0/acc0 input design_1_i/fir_filter_0/U0/acc0/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#66 Warning
+Input pipelining  
+DSP design_1_i/fir_filter_0/U0/acc0 input design_1_i/fir_filter_0/U0/acc0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#67 Warning
+Input pipelining  
+DSP design_1_i/fir_filter_0/U0/acc0 input design_1_i/fir_filter_0/U0/acc0/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#68 Warning
+Input pipelining  
+DSP design_1_i/iir_filter_0/U0/acc0 input design_1_i/iir_filter_0/U0/acc0/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#69 Warning
+Input pipelining  
+DSP design_1_i/iir_filter_0/U0/acc0 input design_1_i/iir_filter_0/U0/acc0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#70 Warning
+Input pipelining  
+DSP design_1_i/iir_filter_0/U0/acc0 input design_1_i/iir_filter_0/U0/acc0/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPOP-1#1 Warning
+PREG Output pipelining  
+DSP design_1_i/fir_filter_0/U0/acc0 output design_1_i/fir_filter_0/U0/acc0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#2 Warning
+PREG Output pipelining  
+DSP design_1_i/iir_filter_0/U0/acc0 output design_1_i/iir_filter_0/U0/acc0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-2#1 Warning
+MREG Output pipelining  
+DSP design_1_i/fir_filter_0/U0/acc0 multiplier stage design_1_i/fir_filter_0/U0/acc0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#2 Warning
+MREG Output pipelining  
+DSP design_1_i/iir_filter_0/U0/acc0 multiplier stage design_1_i/iir_filter_0/U0/acc0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+RTSTAT-10#1 Warning
+No routable loads  
+30 net(s) have no routable loads. The problem bus(es) and/or net(s) are design_1_i/smartconnect_0/inst/m00_nodes/m00_ar_node/inst/mi_handler_m_sc_areset_pipe,
+design_1_i/smartconnect_0/inst/m00_nodes/m00_aw_node/inst/mi_handler_m_sc_areset_pipe,
+design_1_i/smartconnect_0/inst/m00_nodes/m00_b_node/inst/mi_handler_m_sc_areset_pipe,
+design_1_i/smartconnect_0/inst/m00_nodes/m00_r_node/inst/mi_handler_m_sc_areset_pipe,
+design_1_i/smartconnect_0/inst/m00_nodes/m00_w_node/inst/mi_handler_m_sc_areset_pipe,
+design_1_i/smartconnect_0/inst/m01_nodes/m01_ar_node/inst/mi_handler_m_sc_areset_pipe,
+design_1_i/smartconnect_0/inst/m01_nodes/m01_aw_node/inst/mi_handler_m_sc_areset_pipe,
+design_1_i/smartconnect_0/inst/m01_nodes/m01_b_node/inst/mi_handler_m_sc_areset_pipe,
+design_1_i/smartconnect_0/inst/m01_nodes/m01_r_node/inst/mi_handler_m_sc_areset_pipe,
+design_1_i/smartconnect_0/inst/m01_nodes/m01_w_node/inst/mi_handler_m_sc_areset_pipe,
+design_1_i/smartconnect_0/inst/m02_nodes/m02_ar_node/inst/mi_handler_m_sc_areset_pipe,
+design_1_i/smartconnect_0/inst/m02_nodes/m02_aw_node/inst/mi_handler_m_sc_areset_pipe,
+design_1_i/smartconnect_0/inst/m02_nodes/m02_b_node/inst/mi_handler_m_sc_areset_pipe,
+design_1_i/smartconnect_0/inst/m02_nodes/m02_r_node/inst/mi_handler_m_sc_areset_pipe,
+design_1_i/smartconnect_0/inst/m02_nodes/m02_w_node/inst/mi_handler_m_sc_areset_pipe
+ (the first 15 of 30 listed).
+Related violations: <none>
+
+

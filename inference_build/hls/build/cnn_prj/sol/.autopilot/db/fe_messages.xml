@@ -1,0 +1,458 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:30:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="conv" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=acc complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:32:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="conv" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:37:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="conv" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:41:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="conv" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:47:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="conv" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="C:/Users/aless/FPGAs/course_project/inference_build/scripts/hls_cnn.tcl:14:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=cnn_accel" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:56:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=s_axilite port=x bundle=ctrl" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:57:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=s_axilite port=wsel bundle=ctrl" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:58:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=s_axilite port=logits bundle=ctrl" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:59:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=s_axilite port=cls bundle=ctrl" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:60:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=s_axilite port=return bundle=ctrl" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:62:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=CW0 dim=2 complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:63:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=CW1 dim=2 complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:64:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=CW2 dim=2 complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:65:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=CB0 dim=2 complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:66:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=CB1 dim=2 complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:67:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=CB2 dim=2 complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:73:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=a0 dim=1 complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:74:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=a1 dim=1 complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:75:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=a2 dim=1 complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:76:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=a3 dim=1 complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:83:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=3" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:86:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:96:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=g complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:98:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:103:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:105:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="../cnn/cnn.cpp:115:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="cnn_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:104:27" msg_body="Loop 'VITIS_LOOP_104_3' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_104_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:85:26" msg_body="Loop 'VITIS_LOOP_85_1' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_85_1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:40:34" msg_body="Loop 'VITIS_LOOP_40_2' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_40_2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:55:0" msg_body="Unrolling loop 'VITIS_LOOP_104_3' (../cnn/cnn.cpp:104:27) in function 'cnn_accel' completely with a factor of 32">
+        <args Factor="32" LoopLoc="../cnn/cnn.cpp:104:27" LoopName="VITIS_LOOP_104_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:55:0" msg_body="Unrolling loop 'VITIS_LOOP_97_2' (../cnn/cnn.cpp:97:22) in function 'cnn_accel' completely with a factor of 32">
+        <args Factor="32" LoopLoc="../cnn/cnn.cpp:97:22" LoopName="VITIS_LOOP_97_2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:98:1" msg_body="unroll  false cnn_accel ../cnn/cnn.cpp:98:1">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="false" PragmaSrcLoc="../cnn/cnn.cpp:98:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 98 Column 1" PragmaType="unroll"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:55:0" msg_body="Unrolling loop 'VITIS_LOOP_85_1' (../cnn/cnn.cpp:85:26) in function 'cnn_accel' completely with a factor of 12">
+        <args Factor="12" LoopLoc="../cnn/cnn.cpp:85:26" LoopName="VITIS_LOOP_85_1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:25:0" msg_body="Unrolling loop 'VITIS_LOOP_31_1' (../cnn/cnn.cpp:31:26) in function 'conv&lt;32, 32, 3, 2, 1, 64, 32&gt;' completely with a factor of 32">
+        <args Factor="32" LoopLoc="../cnn/cnn.cpp:31:26" LoopName="VITIS_LOOP_31_1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:32:1" msg_body="unroll  false conv&lt;32, 32, 3, 2, 1, 64, 32&gt; ../cnn/cnn.cpp:32:1">
+        <args PragmaFunction="conv&lt;32, 32, 3, 2, 1, 64, 32&gt;" PragmaIsAuto="false" PragmaSrcLoc="../cnn/cnn.cpp:32:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 32 Column 1" PragmaType="unroll"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:25:0" msg_body="Unrolling loop 'VITIS_LOOP_40_2' (../cnn/cnn.cpp:40:34) in function 'conv&lt;32, 32, 3, 2, 1, 64, 32&gt;' completely with a factor of 32">
+        <args Factor="32" LoopLoc="../cnn/cnn.cpp:40:34" LoopName="VITIS_LOOP_40_2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:25:0" msg_body="Unrolling loop 'VITIS_LOOP_46_3' (../cnn/cnn.cpp:46:26) in function 'conv&lt;32, 32, 3, 2, 1, 64, 32&gt;' completely with a factor of 32">
+        <args Factor="32" LoopLoc="../cnn/cnn.cpp:46:26" LoopName="VITIS_LOOP_46_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:47:1" msg_body="unroll  false conv&lt;32, 32, 3, 2, 1, 64, 32&gt; ../cnn/cnn.cpp:47:1">
+        <args PragmaFunction="conv&lt;32, 32, 3, 2, 1, 64, 32&gt;" PragmaIsAuto="false" PragmaSrcLoc="../cnn/cnn.cpp:47:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 47 Column 1" PragmaType="unroll"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:25:0" msg_body="Unrolling loop 'VITIS_LOOP_31_1' (../cnn/cnn.cpp:31:26) in function 'conv&lt;16, 32, 5, 2, 2, 128, 64&gt;' completely with a factor of 32">
+        <args Factor="32" LoopLoc="../cnn/cnn.cpp:31:26" LoopName="VITIS_LOOP_31_1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:32:1" msg_body="unroll  false conv&lt;16, 32, 5, 2, 2, 128, 64&gt; ../cnn/cnn.cpp:32:1">
+        <args PragmaFunction="conv&lt;16, 32, 5, 2, 2, 128, 64&gt;" PragmaIsAuto="false" PragmaSrcLoc="../cnn/cnn.cpp:32:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 32 Column 1" PragmaType="unroll"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:25:0" msg_body="Unrolling loop 'VITIS_LOOP_40_2' (../cnn/cnn.cpp:40:34) in function 'conv&lt;16, 32, 5, 2, 2, 128, 64&gt;' completely with a factor of 32">
+        <args Factor="32" LoopLoc="../cnn/cnn.cpp:40:34" LoopName="VITIS_LOOP_40_2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:25:0" msg_body="Unrolling loop 'VITIS_LOOP_46_3' (../cnn/cnn.cpp:46:26) in function 'conv&lt;16, 32, 5, 2, 2, 128, 64&gt;' completely with a factor of 32">
+        <args Factor="32" LoopLoc="../cnn/cnn.cpp:46:26" LoopName="VITIS_LOOP_46_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:47:1" msg_body="unroll  false conv&lt;16, 32, 5, 2, 2, 128, 64&gt; ../cnn/cnn.cpp:47:1">
+        <args PragmaFunction="conv&lt;16, 32, 5, 2, 2, 128, 64&gt;" PragmaIsAuto="false" PragmaSrcLoc="../cnn/cnn.cpp:47:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 47 Column 1" PragmaType="unroll"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:25:0" msg_body="Unrolling loop 'VITIS_LOOP_31_1' (../cnn/cnn.cpp:31:26) in function 'conv&lt;6, 16, 5, 2, 2, 256, 128&gt;' completely with a factor of 16">
+        <args Factor="16" LoopLoc="../cnn/cnn.cpp:31:26" LoopName="VITIS_LOOP_31_1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:32:1" msg_body="unroll  false conv&lt;6, 16, 5, 2, 2, 256, 128&gt; ../cnn/cnn.cpp:32:1">
+        <args PragmaFunction="conv&lt;6, 16, 5, 2, 2, 256, 128&gt;" PragmaIsAuto="false" PragmaSrcLoc="../cnn/cnn.cpp:32:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 32 Column 1" PragmaType="unroll"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:25:0" msg_body="Unrolling loop 'VITIS_LOOP_40_2' (../cnn/cnn.cpp:40:34) in function 'conv&lt;6, 16, 5, 2, 2, 256, 128&gt;' completely with a factor of 16">
+        <args Factor="16" LoopLoc="../cnn/cnn.cpp:40:34" LoopName="VITIS_LOOP_40_2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:25:0" msg_body="Unrolling loop 'VITIS_LOOP_46_3' (../cnn/cnn.cpp:46:26) in function 'conv&lt;6, 16, 5, 2, 2, 256, 128&gt;' completely with a factor of 16">
+        <args Factor="16" LoopLoc="../cnn/cnn.cpp:46:26" LoopName="VITIS_LOOP_46_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:47:1" msg_body="unroll  false conv&lt;6, 16, 5, 2, 2, 256, 128&gt; ../cnn/cnn.cpp:47:1">
+        <args PragmaFunction="conv&lt;6, 16, 5, 2, 2, 256, 128&gt;" PragmaIsAuto="false" PragmaSrcLoc="../cnn/cnn.cpp:47:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 47 Column 1" PragmaType="unroll"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:72:0" msg_body="Applying array_partition to '_ZZ9cnn_accelPKjjPiS1_E2a3': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="_ZZ9cnn_accelPKjjPiS1_E2a3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:76:1" msg_body="array_partition dim=1 type=complete variable=cnn_accel(unsigned int const*, unsigned int, int*, int*)::a3 false cnn_accel ../cnn/cnn.cpp:76:1 cnn_accel(unsigned int const*, unsigned int, int*, int*)::a3 ../cnn/cnn.cpp:72:0">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="false" PragmaOptions="dim=1 type=complete variable=cnn_accel(unsigned int const*, unsigned int, int*, int*)::a3" PragmaSrcLoc="../cnn/cnn.cpp:76:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 76 Column 1" PragmaType="array_partition" VarLoc="../cnn/cnn.cpp:72:0" VarName="cnn_accel(unsigned int const*, unsigned int, int*, int*)::a3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:71:0" msg_body="Applying array_partition to '_ZZ9cnn_accelPKjjPiS1_E2a2': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="_ZZ9cnn_accelPKjjPiS1_E2a2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:75:1" msg_body="array_partition dim=1 type=complete variable=cnn_accel(unsigned int const*, unsigned int, int*, int*)::a2 false cnn_accel ../cnn/cnn.cpp:75:1 cnn_accel(unsigned int const*, unsigned int, int*, int*)::a2 ../cnn/cnn.cpp:71:0">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="false" PragmaOptions="dim=1 type=complete variable=cnn_accel(unsigned int const*, unsigned int, int*, int*)::a2" PragmaSrcLoc="../cnn/cnn.cpp:75:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 75 Column 1" PragmaType="array_partition" VarLoc="../cnn/cnn.cpp:71:0" VarName="cnn_accel(unsigned int const*, unsigned int, int*, int*)::a2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:70:0" msg_body="Applying array_partition to '_ZZ9cnn_accelPKjjPiS1_E2a1': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="_ZZ9cnn_accelPKjjPiS1_E2a1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:74:1" msg_body="array_partition dim=1 type=complete variable=cnn_accel(unsigned int const*, unsigned int, int*, int*)::a1 false cnn_accel ../cnn/cnn.cpp:74:1 cnn_accel(unsigned int const*, unsigned int, int*, int*)::a1 ../cnn/cnn.cpp:70:0">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="false" PragmaOptions="dim=1 type=complete variable=cnn_accel(unsigned int const*, unsigned int, int*, int*)::a1" PragmaSrcLoc="../cnn/cnn.cpp:74:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 74 Column 1" PragmaType="array_partition" VarLoc="../cnn/cnn.cpp:70:0" VarName="cnn_accel(unsigned int const*, unsigned int, int*, int*)::a1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:69:0" msg_body="Applying array_partition to '_ZZ9cnn_accelPKjjPiS1_E2a0': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="_ZZ9cnn_accelPKjjPiS1_E2a0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:73:1" msg_body="array_partition dim=1 type=complete variable=cnn_accel(unsigned int const*, unsigned int, int*, int*)::a0 false cnn_accel ../cnn/cnn.cpp:73:1 cnn_accel(unsigned int const*, unsigned int, int*, int*)::a0 ../cnn/cnn.cpp:69:0">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="false" PragmaOptions="dim=1 type=complete variable=cnn_accel(unsigned int const*, unsigned int, int*, int*)::a0" PragmaSrcLoc="../cnn/cnn.cpp:73:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 73 Column 1" PragmaType="array_partition" VarLoc="../cnn/cnn.cpp:69:0" VarName="cnn_accel(unsigned int const*, unsigned int, int*, int*)::a0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:12:0" msg_body="Applying array_partition to '_ZL3CB2': Complete partitioning on dimension 2.">
+        <args Dim="2" Mode="Complete" UOName="_ZL3CB2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=2 type=complete variable=CB2 false cnn_accel ../cnn/cnn.cpp:67:1 CB2 C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:12:0">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="false" PragmaOptions="dim=2 type=complete variable=CB2" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarLoc="C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:12:0" VarName="CB2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:9:0" msg_body="Applying array_partition to '_ZL3CB1': Complete partitioning on dimension 2.">
+        <args Dim="2" Mode="Complete" UOName="_ZL3CB1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=2 type=complete variable=CB1 false cnn_accel ../cnn/cnn.cpp:66:1 CB1 C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:9:0">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="false" PragmaOptions="dim=2 type=complete variable=CB1" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarLoc="C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:9:0" VarName="CB1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:6:0" msg_body="Applying array_partition to '_ZL3CB0': Complete partitioning on dimension 2.">
+        <args Dim="2" Mode="Complete" UOName="_ZL3CB0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:65:1" msg_body="array_partition dim=2 type=complete variable=CB0 false cnn_accel ../cnn/cnn.cpp:65:1 CB0 C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:6:0">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="false" PragmaOptions="dim=2 type=complete variable=CB0" PragmaSrcLoc="../cnn/cnn.cpp:65:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 65 Column 1" PragmaType="array_partition" VarLoc="C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:6:0" VarName="CB0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:11:0" msg_body="Applying array_partition to '_ZL3CW2': Complete partitioning on dimension 2.">
+        <args Dim="2" Mode="Complete" UOName="_ZL3CW2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:64:1" msg_body="array_partition dim=2 type=complete variable=CW2 false cnn_accel ../cnn/cnn.cpp:64:1 CW2 C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:11:0">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="false" PragmaOptions="dim=2 type=complete variable=CW2" PragmaSrcLoc="../cnn/cnn.cpp:64:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 64 Column 1" PragmaType="array_partition" VarLoc="C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:11:0" VarName="CW2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:8:0" msg_body="Applying array_partition to '_ZL3CW1': Complete partitioning on dimension 2.">
+        <args Dim="2" Mode="Complete" UOName="_ZL3CW1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:63:1" msg_body="array_partition dim=2 type=complete variable=CW1 false cnn_accel ../cnn/cnn.cpp:63:1 CW1 C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:8:0">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="false" PragmaOptions="dim=2 type=complete variable=CW1" PragmaSrcLoc="../cnn/cnn.cpp:63:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 63 Column 1" PragmaType="array_partition" VarLoc="C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:8:0" VarName="CW1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:5:0" msg_body="Applying array_partition to '_ZL3CW0': Complete partitioning on dimension 2.">
+        <args Dim="2" Mode="Complete" UOName="_ZL3CW0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:62:1" msg_body="array_partition dim=2 type=complete variable=CW0 false cnn_accel ../cnn/cnn.cpp:62:1 CW0 C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:5:0">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="false" PragmaOptions="dim=2 type=complete variable=CW0" PragmaSrcLoc="../cnn/cnn.cpp:62:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 62 Column 1" PragmaType="array_partition" VarLoc="C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:5:0" VarName="CW0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:95:9" msg_body="Applying array_partition to 'g': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="g"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:96:1" msg_body="array_partition dim=1 type=complete variable=g false cnn_accel ../cnn/cnn.cpp:96:1 g ../cnn/cnn.cpp:95:9">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="false" PragmaOptions="dim=1 type=complete variable=g" PragmaSrcLoc="../cnn/cnn.cpp:96:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 96 Column 1" PragmaType="array_partition" VarLoc="../cnn/cnn.cpp:95:9" VarName="g"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_9 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_9">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_9" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_9"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_8 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_8">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_8" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_8"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_7 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_7">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_7" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_7"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_6 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_6">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_6" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_6"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_5 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_5">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_5" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_5"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_4 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_4">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_4" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_4"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_31 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_31">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_31" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_31"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_30 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_30">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_30" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_30"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_3 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_3">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_3" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_29 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_29">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_29" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_29"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_28 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_28">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_28" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_28"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_27 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_27">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_27" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_27"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_26 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_26">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_26" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_26"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_25 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_25">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_25" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_25"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_24 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_24">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_24" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_24"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_23 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_23">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_23" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_23"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_22 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_22">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_22" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_22"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_21 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_21">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_21" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_21"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_20 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_20">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_20" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_20"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_2 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_2">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_2" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_19 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_19">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_19" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_19"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_18 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_18">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_18" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_18"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_17 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_17">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_17" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_17"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_16 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_16">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_16" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_16"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_15 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_15">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_15" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_15"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_14 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_14">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_14" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_14"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_13 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_13">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_13" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_13"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_12 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_12">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_12" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_12"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_11 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_11">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_11" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_11"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_10 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_10">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_10" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_10"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_1 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_1">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_1" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:67:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB2_0 true cnn_accel ../cnn/cnn.cpp:67:1 _ZL3CB2_0">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB2_0" PragmaSrcLoc="../cnn/cnn.cpp:67:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 67 Column 1" PragmaType="array_partition" VarName="_ZL3CB2_0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_9 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_9">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_9" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_9"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_8 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_8">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_8" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_8"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_7 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_7">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_7" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_7"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_6 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_6">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_6" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_6"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_5 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_5">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_5" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_5"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_4 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_4">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_4" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_4"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_31 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_31">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_31" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_31"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_30 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_30">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_30" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_30"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_3 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_3">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_3" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_29 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_29">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_29" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_29"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_28 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_28">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_28" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_28"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_27 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_27">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_27" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_27"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_26 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_26">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_26" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_26"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_25 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_25">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_25" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_25"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_24 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_24">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_24" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_24"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_23 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_23">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_23" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_23"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_22 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_22">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_22" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_22"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_21 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_21">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_21" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_21"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_20 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_20">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_20" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_20"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_2 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_2">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_2" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_19 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_19">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_19" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_19"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_18 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_18">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_18" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_18"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_17 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_17">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_17" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_17"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_16 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_16">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_16" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_16"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_15 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_15">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_15" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_15"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_14 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_14">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_14" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_14"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_13 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_13">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_13" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_13"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_12 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_12">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_12" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_12"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_11 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_11">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_11" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_11"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_10 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_10">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_10" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_10"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_1 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_1">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_1" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:66:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB1_0 true cnn_accel ../cnn/cnn.cpp:66:1 _ZL3CB1_0">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB1_0" PragmaSrcLoc="../cnn/cnn.cpp:66:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 66 Column 1" PragmaType="array_partition" VarName="_ZL3CB1_0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:65:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB0_9 true cnn_accel ../cnn/cnn.cpp:65:1 _ZL3CB0_9">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB0_9" PragmaSrcLoc="../cnn/cnn.cpp:65:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 65 Column 1" PragmaType="array_partition" VarName="_ZL3CB0_9"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:65:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB0_8 true cnn_accel ../cnn/cnn.cpp:65:1 _ZL3CB0_8">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB0_8" PragmaSrcLoc="../cnn/cnn.cpp:65:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 65 Column 1" PragmaType="array_partition" VarName="_ZL3CB0_8"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:65:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB0_7 true cnn_accel ../cnn/cnn.cpp:65:1 _ZL3CB0_7">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB0_7" PragmaSrcLoc="../cnn/cnn.cpp:65:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 65 Column 1" PragmaType="array_partition" VarName="_ZL3CB0_7"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:65:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB0_6 true cnn_accel ../cnn/cnn.cpp:65:1 _ZL3CB0_6">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB0_6" PragmaSrcLoc="../cnn/cnn.cpp:65:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 65 Column 1" PragmaType="array_partition" VarName="_ZL3CB0_6"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:65:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB0_5 true cnn_accel ../cnn/cnn.cpp:65:1 _ZL3CB0_5">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB0_5" PragmaSrcLoc="../cnn/cnn.cpp:65:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 65 Column 1" PragmaType="array_partition" VarName="_ZL3CB0_5"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:65:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB0_4 true cnn_accel ../cnn/cnn.cpp:65:1 _ZL3CB0_4">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB0_4" PragmaSrcLoc="../cnn/cnn.cpp:65:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 65 Column 1" PragmaType="array_partition" VarName="_ZL3CB0_4"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:65:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB0_3 true cnn_accel ../cnn/cnn.cpp:65:1 _ZL3CB0_3">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB0_3" PragmaSrcLoc="../cnn/cnn.cpp:65:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 65 Column 1" PragmaType="array_partition" VarName="_ZL3CB0_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:65:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB0_2 true cnn_accel ../cnn/cnn.cpp:65:1 _ZL3CB0_2">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB0_2" PragmaSrcLoc="../cnn/cnn.cpp:65:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 65 Column 1" PragmaType="array_partition" VarName="_ZL3CB0_2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:65:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB0_15 true cnn_accel ../cnn/cnn.cpp:65:1 _ZL3CB0_15">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB0_15" PragmaSrcLoc="../cnn/cnn.cpp:65:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 65 Column 1" PragmaType="array_partition" VarName="_ZL3CB0_15"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:65:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB0_14 true cnn_accel ../cnn/cnn.cpp:65:1 _ZL3CB0_14">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB0_14" PragmaSrcLoc="../cnn/cnn.cpp:65:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 65 Column 1" PragmaType="array_partition" VarName="_ZL3CB0_14"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:65:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB0_13 true cnn_accel ../cnn/cnn.cpp:65:1 _ZL3CB0_13">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB0_13" PragmaSrcLoc="../cnn/cnn.cpp:65:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 65 Column 1" PragmaType="array_partition" VarName="_ZL3CB0_13"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:65:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB0_12 true cnn_accel ../cnn/cnn.cpp:65:1 _ZL3CB0_12">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB0_12" PragmaSrcLoc="../cnn/cnn.cpp:65:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 65 Column 1" PragmaType="array_partition" VarName="_ZL3CB0_12"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:65:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB0_11 true cnn_accel ../cnn/cnn.cpp:65:1 _ZL3CB0_11">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB0_11" PragmaSrcLoc="../cnn/cnn.cpp:65:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 65 Column 1" PragmaType="array_partition" VarName="_ZL3CB0_11"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:65:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB0_10 true cnn_accel ../cnn/cnn.cpp:65:1 _ZL3CB0_10">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB0_10" PragmaSrcLoc="../cnn/cnn.cpp:65:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 65 Column 1" PragmaType="array_partition" VarName="_ZL3CB0_10"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:65:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB0_1 true cnn_accel ../cnn/cnn.cpp:65:1 _ZL3CB0_1">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB0_1" PragmaSrcLoc="../cnn/cnn.cpp:65:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 65 Column 1" PragmaType="array_partition" VarName="_ZL3CB0_1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_ACK" msg_id="214-487" msg_severity="INFO" msg_loc="../cnn/cnn.cpp:65:1" msg_body="array_partition dim=0 type=complete variable=_ZL3CB0_0 true cnn_accel ../cnn/cnn.cpp:65:1 _ZL3CB0_0">
+        <args PragmaFunction="cnn_accel" PragmaIsAuto="true" PragmaOptions="dim=0 type=complete variable=_ZL3CB0_0" PragmaSrcLoc="../cnn/cnn.cpp:65:1" PragmaSrcLoc-DebugLoc="File ../cnn/cnn.cpp Line 65 Column 1" PragmaType="array_partition" VarName="_ZL3CB0_0"/>
+    </msg>
+</xilinx:hls_fe_msgs>

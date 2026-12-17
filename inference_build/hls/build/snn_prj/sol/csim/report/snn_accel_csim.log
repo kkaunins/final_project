@@ -1,0 +1,10 @@
+INFO: [SIM 2] *************** CSIM start ***************
+   Compiling ../../../../../snn/tb_snn.cpp in debug mode
+   Compiling ../../../../../snn/snn.cpp in debug mode
+   Generating csim.exe
+set 0 win 0: scores -14496 136954 -113014 78611 -62582 class 1 spikes in 34 hidden 540 (expected 34 540)
+set 1 win 0: scores -24065 148318 -99853 49449 -56580 class 1 spikes in 46 hidden 520 (expected 46 520)
+set 2 win 0: scores -45740 150169 -98028 4900 -63178 class 1 spikes in 0 hidden 0 (expected 0 0)
+TEST PASSED (0 mismatches)
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

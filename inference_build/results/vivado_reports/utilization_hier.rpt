@@ -1,0 +1,53 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Thu Dec 17 13:34:50 2026
+| Host         : DESKTOP-BTRCADA running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file C:/Users/aless/FPGAs/course_project/inference_build/results/vivado_reports/utilization_hier.rpt
+| Design       : design_1_wrapper
+| Device       : xc7z020clg400-1
+| Speed File   : -1
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------+------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|       Instance       |                  Module                  | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++----------------------+------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| design_1_wrapper     |                                    (top) |      24156 |      23381 |     727 |   48 | 24122 |      2 |    144 |         66 |
+|   (design_1_wrapper) |                                    (top) |          0 |          0 |       0 |    0 |     0 |      0 |      0 |          0 |
+|   design_1_i         |                                 design_1 |      24156 |      23381 |     727 |   48 | 24122 |      2 |    144 |         66 |
+|     snn_accel_0      |                   design_1_snn_accel_0_0 |      11255 |      11217 |      38 |    0 | 11130 |      1 |     75 |          0 |
+|       U0             |         design_1_snn_accel_0_0_snn_accel |      11255 |      11217 |      38 |    0 | 11130 |      1 |     75 |          0 |
+|     CTRL_0           |                        design_1_CTRL_0_0 |         62 |         62 |       0 |    0 |    73 |      0 |      0 |          0 |
+|       U0             |                   design_1_CTRL_0_0_CTRL |         62 |         62 |       0 |    0 |    73 |      0 |      0 |          0 |
+|     IMU_Sequencer_0  |               design_1_IMU_Sequencer_0_0 |         18 |         18 |       0 |    0 |   321 |      0 |      0 |          0 |
+|       U0             | design_1_IMU_Sequencer_0_0_IMU_Sequencer |         18 |         18 |       0 |    0 |   321 |      0 |      0 |          0 |
+|     axi_gpio_0       |                    design_1_axi_gpio_0_0 |        129 |        129 |       0 |    0 |   542 |      0 |      0 |          0 |
+|       U0             |           design_1_axi_gpio_0_0_axi_gpio |        129 |        129 |       0 |    0 |   542 |      0 |      0 |          0 |
+|     axi_gpio_1       |                    design_1_axi_gpio_1_0 |        129 |        129 |       0 |    0 |   542 |      0 |      0 |          0 |
+|       U0             |           design_1_axi_gpio_1_0_axi_gpio |        129 |        129 |       0 |    0 |   542 |      0 |      0 |          0 |
+|     axi_gpio_2       |                    design_1_axi_gpio_2_0 |        116 |        116 |       0 |    0 |   322 |      0 |      0 |          0 |
+|       U0             |           design_1_axi_gpio_2_0_axi_gpio |        116 |        116 |       0 |    0 |   322 |      0 |      0 |          0 |
+|     cnn_accel_0      |                   design_1_cnn_accel_0_0 |       8770 |       8050 |     687 |   33 |  6093 |      1 |     69 |         64 |
+|       U0             |         design_1_cnn_accel_0_0_cnn_accel |       8770 |       8050 |     687 |   33 |  6093 |      1 |     69 |         64 |
+|     fir_filter_0     |                  design_1_fir_filter_0_0 |       1301 |       1301 |       0 |    0 |  1913 |      0 |      0 |          1 |
+|       U0             |       design_1_fir_filter_0_0_fir_filter |       1301 |       1301 |       0 |    0 |  1913 |      0 |      0 |          1 |
+|     iir_filter_0     |                  design_1_iir_filter_0_0 |        848 |        848 |       0 |    0 |  1684 |      0 |      0 |          1 |
+|       U0             |       design_1_iir_filter_0_0_iir_filter |        848 |        848 |       0 |    0 |  1684 |      0 |      0 |          1 |
+|     sample_mux_0     |                  design_1_sample_mux_0_0 |        189 |        189 |       0 |    0 |   167 |      0 |      0 |          0 |
+|       U0             |       design_1_sample_mux_0_0_sample_mux |        189 |        189 |       0 |    0 |   167 |      0 |      0 |          0 |
+|     smartconnect_0   |                design_1_smartconnect_0_0 |       1315 |       1299 |       2 |   14 |  1287 |      0 |      0 |          0 |
+|       inst           |        design_1_smartconnect_0_0_bd_48ac |       1315 |       1299 |       2 |   14 |  1287 |      0 |      0 |          0 |
++----------------------+------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

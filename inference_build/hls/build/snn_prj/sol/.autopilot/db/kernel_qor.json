@@ -1,0 +1,218 @@
+{
+    "name": "snn_accel",
+    "type": "function",
+    "pipelined": "yes",
+    "dataflowed": "no",
+    "original_ti": 30096,
+    "original_tl": 30095,
+    "calculated_ti": -1,
+    "calculated_tl": -1,
+    "assume_ti": -1,
+    "assume_tl": -1,
+    "CIs": [
+        {
+            "ID": 0,
+            "name": "snn_accel_Pipeline_UNPACK",
+            "type": "function",
+            "pipelined": "yes",
+            "dataflowed": "no",
+            "original_ti": 258,
+            "original_tl": 258,
+            "calculated_ti": -1,
+            "calculated_tl": -1,
+            "assume_ti": -1,
+            "assume_tl": -1,
+            "CIs": [],
+            "loops": [
+                {
+                    "name": "UNPACK",
+                    "type": "loop",
+                    "trip_count": 128,
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 256,
+                    "original_tl": 257,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": []
+                }
+            ]
+        },
+        {
+            "ID": 1,
+            "name": "snn_accel_Pipeline_VITIS_LOOP_155_13",
+            "type": "function",
+            "pipelined": "yes",
+            "dataflowed": "no",
+            "original_ti": 7,
+            "original_tl": 7,
+            "calculated_ti": -1,
+            "calculated_tl": -1,
+            "assume_ti": -1,
+            "assume_tl": -1,
+            "CIs": [],
+            "loops": [
+                {
+                    "name": "VITIS_LOOP_155_13",
+                    "type": "loop",
+                    "trip_count": 5,
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 5,
+                    "original_tl": 6,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": []
+                }
+            ]
+        }
+    ],
+    "loops": [
+        {
+            "name": "STEP",
+            "type": "loop",
+            "trip_count": 128,
+            "pipelined": "no",
+            "dataflowed": "no",
+            "original_ti": 29824,
+            "original_tl": 29824,
+            "calculated_ti": -1,
+            "calculated_tl": -1,
+            "assume_ti": -1,
+            "assume_tl": -1,
+            "CIs": [
+                {
+                    "ID": 2,
+                    "name": "snn_accel_Pipeline_IN",
+                    "type": "function",
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 9,
+                    "original_tl": 9,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": [
+                        {
+                            "name": "IN",
+                            "type": "loop",
+                            "trip_count": 6,
+                            "pipelined": "yes",
+                            "dataflowed": "no",
+                            "original_ti": 6,
+                            "original_tl": 8,
+                            "calculated_ti": -1,
+                            "calculated_tl": -1,
+                            "assume_ti": -1,
+                            "assume_tl": -1,
+                            "CIs": [],
+                            "loops": []
+                        }
+                    ]
+                },
+                {
+                    "ID": 3,
+                    "name": "snn_accel_Pipeline_REC",
+                    "type": "function",
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 68,
+                    "original_tl": 68,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": [
+                        {
+                            "name": "REC",
+                            "type": "loop",
+                            "trip_count": 64,
+                            "pipelined": "yes",
+                            "dataflowed": "no",
+                            "original_ti": 64,
+                            "original_tl": 67,
+                            "calculated_ti": -1,
+                            "calculated_tl": -1,
+                            "assume_ti": -1,
+                            "assume_tl": -1,
+                            "CIs": [],
+                            "loops": []
+                        }
+                    ]
+                },
+                {
+                    "ID": 4,
+                    "name": "snn_accel_Pipeline_LIST",
+                    "type": "function",
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 66,
+                    "original_tl": 66,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": [
+                        {
+                            "name": "LIST",
+                            "type": "loop",
+                            "trip_count": 64,
+                            "pipelined": "yes",
+                            "dataflowed": "no",
+                            "original_ti": 64,
+                            "original_tl": 64,
+                            "calculated_ti": -1,
+                            "calculated_tl": -1,
+                            "assume_ti": -1,
+                            "assume_tl": -1,
+                            "CIs": [],
+                            "loops": []
+                        }
+                    ]
+                },
+                {
+                    "ID": 5,
+                    "name": "snn_accel_Pipeline_OUT",
+                    "type": "function",
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 68,
+                    "original_tl": 68,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": [
+                        {
+                            "name": "OUT",
+                            "type": "loop",
+                            "trip_count": 64,
+                            "pipelined": "yes",
+                            "dataflowed": "no",
+                            "original_ti": 64,
+                            "original_tl": 67,
+                            "calculated_ti": -1,
+                            "calculated_tl": -1,
+                            "assume_ti": -1,
+                            "assume_tl": -1,
+                            "CIs": [],
+                            "loops": []
+                        }
+                    ]
+                }
+            ],
+            "loops": []
+        }
+    ]
+}

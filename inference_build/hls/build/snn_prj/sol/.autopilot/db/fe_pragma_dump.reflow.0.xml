@@ -1,0 +1,70 @@
+<pragmas>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<7, false>::checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::length" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<4, false>::checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<8, true>::checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<8, true>::ap_int_base" off="0" region="0" recursive="0"/>
+<pragma file="C:/AMDDesignTools/2026.1/Vitis/common/technology/autopilot\etc/ap_common.h" line="530" pragmaType="inline" parentfunction="ssdm_int<7, false>::ssdm_int" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<64, false>::get" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::ap_int_base" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<64, false>::ap_range_ref" off="0" region="0" recursive="0"/>
+<pragma file="C:/AMDDesignTools/2026.1/Vitis/common/technology/autopilot\etc/ap_common.h" line="530" pragmaType="inline" parentfunction="ssdm_int<64, false>::ssdm_int" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<64>::ap_uint" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<4>::ap_uint" off="0" region="0" recursive="0"/>
+<pragma file="C:/AMDDesignTools/2026.1/Vitis/common/technology/autopilot\etc/ap_common.h" line="530" pragmaType="inline" parentfunction="ssdm_int<4, false>::ssdm_int" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_concat_ref<32, ap_int_base<32, false>, 32, ap_int_base<32, false>>::ap_concat_ref" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int<8>::ap_int" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::operator," off="0" region="0" recursive="0"/>
+<pragma file="C:/AMDDesignTools/2026.1/Vitis/common/technology/autopilot\etc/ap_common.h" line="530" pragmaType="inline" parentfunction="ssdm_int<32, false>::ssdm_int" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<32>::ap_uint" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<64, false>::range" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int<8>::ap_int" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<7, false>::operator unsigned long long" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<7, false>::ap_int_base" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<8, true>::ap_int_base" off="0" region="0" recursive="0"/>
+<pragma file="C:/AMDDesignTools/2026.1/Vitis/common/technology/autopilot\etc/ap_common.h" line="522" pragmaType="inline" parentfunction="ssdm_int<8, true>::ssdm_int" off="0" region="0" recursive="0"/>
+<pragma file="../snn/snn.cpp" line="87" pragmaType="unroll" parentfunction="snn_accel" factor="-1" skip_exit_check="0"/>
+<pragma file="../snn/snn.cpp" line="96" pragmaType="unroll" parentfunction="snn_accel" factor="-1" skip_exit_check="0"/>
+<pragma file="../snn/snn.cpp" line="101" pragmaType="pipeline" parentfunction="snn_accel" off="0" ii="1" rewind="0" style=""/>
+<pragma file="../snn/snn.cpp" line="102" pragmaType="loop_tripcount" parentfunction="snn_accel" min="0" max="12" avg="6"/>
+<pragma file="../snn/snn.cpp" line="110" pragmaType="pipeline" parentfunction="snn_accel" off="0" ii="1" rewind="0" style=""/>
+<pragma file="../snn/snn.cpp" line="111" pragmaType="loop_tripcount" parentfunction="snn_accel" min="0" max="64" avg="32"/>
+<pragma file="../snn/snn.cpp" line="122" pragmaType="unroll" parentfunction="snn_accel" factor="-1" skip_exit_check="0"/>
+<pragma file="../snn/snn.cpp" line="128" pragmaType="pipeline" parentfunction="snn_accel" off="0" ii="1" rewind="0" style=""/>
+<pragma file="../snn/snn.cpp" line="134" pragmaType="unroll" parentfunction="snn_accel" factor="-1" skip_exit_check="0"/>
+<pragma file="../snn/snn.cpp" line="138" pragmaType="pipeline" parentfunction="snn_accel" off="0" ii="1" rewind="0" style=""/>
+<pragma file="../snn/snn.cpp" line="139" pragmaType="loop_tripcount" parentfunction="snn_accel" min="0" max="64" avg="32"/>
+<pragma file="../snn/snn.cpp" line="149" pragmaType="unroll" parentfunction="snn_accel" factor="-1" skip_exit_check="0"/>
+<pragma file="../snn/snn.cpp" line="105" pragmaType="unroll" parentfunction="snn_accel" factor="-1" skip_exit_check="0"/>
+<pragma file="../snn/snn.cpp" line="114" pragmaType="unroll" parentfunction="snn_accel" factor="-1" skip_exit_check="0"/>
+<pragma file="../snn/snn.cpp" line="142" pragmaType="unroll" parentfunction="snn_accel" factor="-1" skip_exit_check="0"/>
+<pragma file="../snn/snn.cpp" line="78" pragmaType="unroll" parentfunction="snn_accel" factor="-1" skip_exit_check="0"/>
+<pragma file="../snn/snn.cpp" line="74" pragmaType="unroll" parentfunction="snn_accel" factor="-1" skip_exit_check="0"/>
+<pragma file="../snn/snn.cpp" line="70" pragmaType="unroll" parentfunction="snn_accel" factor="-1" skip_exit_check="0"/>
+<pragma file="../snn/snn.cpp" line="52" pragmaType="pipeline" parentfunction="snn_accel" off="0" ii="2" rewind="0" style=""/>
+<pragma file="../snn/snn.cpp" line="55" pragmaType="unroll" parentfunction="snn_accel" factor="-1" skip_exit_check="0"/>
+<pragma file="../snn/snn.cpp" line="28" pragmaType="interface" parentfunction="snn_accel" mode="s_axilite" port="x" bundle="ctrl" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="../snn/snn.cpp" line="29" pragmaType="interface" parentfunction="snn_accel" mode="s_axilite" port="wsel" bundle="ctrl" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="../snn/snn.cpp" line="30" pragmaType="interface" parentfunction="snn_accel" mode="s_axilite" port="scores" bundle="ctrl" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="../snn/snn.cpp" line="31" pragmaType="interface" parentfunction="snn_accel" mode="s_axilite" port="cls" bundle="ctrl" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="../snn/snn.cpp" line="32" pragmaType="interface" parentfunction="snn_accel" mode="s_axilite" port="n_in" bundle="ctrl" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="../snn/snn.cpp" line="33" pragmaType="interface" parentfunction="snn_accel" mode="s_axilite" port="n_hid" bundle="ctrl" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="../snn/snn.cpp" line="34" pragmaType="interface" parentfunction="snn_accel" mode="s_axilite" port="" bundle="ctrl" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="../snn/snn.cpp" line="36" pragmaType="array_partition" parentfunction="snn_accel" dim="2" factor="0" mode="complete" dynamic="0" variable="_ZL3SW1"/>
+<pragma file="../snn/snn.cpp" line="37" pragmaType="array_partition" parentfunction="snn_accel" dim="2" factor="0" mode="complete" dynamic="0" variable="_ZL3SWR"/>
+<pragma file="../snn/snn.cpp" line="38" pragmaType="array_partition" parentfunction="snn_accel" dim="2" factor="0" mode="complete" dynamic="0" variable="_ZL3SW2"/>
+<pragma file="../snn/snn.cpp" line="41" pragmaType="array_partition" parentfunction="snn_accel" dim="1" factor="0" mode="complete" dynamic="0" variable="_ZZ9snn_accelPKjjPiS1_S1_S1_E2xd"/>
+<pragma file="../snn/snn.cpp" line="63" pragmaType="array_partition" parentfunction="snn_accel" dim="1" factor="0" mode="complete" dynamic="0" variable="v"/>
+<pragma file="../snn/snn.cpp" line="64" pragmaType="array_partition" parentfunction="snn_accel" dim="1" factor="0" mode="complete" dynamic="0" variable="u"/>
+<pragma file="../snn/snn.cpp" line="65" pragmaType="array_partition" parentfunction="snn_accel" dim="1" factor="0" mode="complete" dynamic="0" variable="score"/>
+<pragma file="../snn/snn.cpp" line="66" pragmaType="array_partition" parentfunction="snn_accel" dim="1" factor="0" mode="complete" dynamic="0" variable="ref"/>
+<pragma file="../snn/snn.cpp" line="120" pragmaType="array_partition" parentfunction="snn_accel" dim="1" factor="0" mode="complete" dynamic="0" variable="s"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<8, true>::operator long long" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<4, false>::operator unsigned long long" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<4, false>::ap_int_base" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<64, false>::ap_int_base" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<7>::ap_uint" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_concat_ref<32, ap_int_base<32, false>, 32, ap_int_base<32, false>>::get" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<64, false>::ap_int_base" off="0" region="0" recursive="0"/>
+</pragmas>

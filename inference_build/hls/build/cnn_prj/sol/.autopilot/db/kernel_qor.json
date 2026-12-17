@@ -1,0 +1,217 @@
+{
+    "name": "cnn_accel",
+    "type": "function",
+    "pipelined": "yes",
+    "dataflowed": "no",
+    "original_ti": 12660,
+    "original_tl": 12659,
+    "calculated_ti": -1,
+    "calculated_tl": -1,
+    "assume_ti": -1,
+    "assume_tl": -1,
+    "CIs": [
+        {
+            "ID": 0,
+            "name": "cnn_accel_Pipeline_UNPACK",
+            "type": "function",
+            "pipelined": "yes",
+            "dataflowed": "no",
+            "original_ti": 386,
+            "original_tl": 386,
+            "calculated_ti": -1,
+            "calculated_tl": -1,
+            "assume_ti": -1,
+            "assume_tl": -1,
+            "CIs": [],
+            "loops": [
+                {
+                    "name": "UNPACK",
+                    "type": "loop",
+                    "trip_count": 128,
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 384,
+                    "original_tl": 385,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": []
+                }
+            ]
+        },
+        {
+            "ID": 1,
+            "name": "conv_6_16_5_2_2_256_128_s",
+            "type": "function",
+            "pipelined": "yes",
+            "dataflowed": "no",
+            "original_ti": 3850,
+            "original_tl": 3850,
+            "calculated_ti": -1,
+            "calculated_tl": -1,
+            "assume_ti": -1,
+            "assume_tl": -1,
+            "CIs": [
+                {
+                    "ID": 0,
+                    "name": "conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK",
+                    "type": "function",
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 3849,
+                    "original_tl": 3849,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": [
+                        {
+                            "name": "T_CI_KK",
+                            "type": "loop",
+                            "trip_count": 3840,
+                            "pipelined": "yes",
+                            "dataflowed": "no",
+                            "original_ti": 3840,
+                            "original_tl": 3848,
+                            "calculated_ti": -1,
+                            "calculated_tl": -1,
+                            "assume_ti": -1,
+                            "assume_tl": -1,
+                            "CIs": [],
+                            "loops": []
+                        }
+                    ]
+                }
+            ],
+            "loops": []
+        },
+        {
+            "ID": 2,
+            "name": "conv_16_32_5_2_2_128_64_s",
+            "type": "function",
+            "pipelined": "yes",
+            "dataflowed": "no",
+            "original_ti": 5128,
+            "original_tl": 5128,
+            "calculated_ti": -1,
+            "calculated_tl": -1,
+            "assume_ti": -1,
+            "assume_tl": -1,
+            "CIs": [],
+            "loops": [
+                {
+                    "name": "T_CI_KK",
+                    "type": "loop",
+                    "trip_count": 5120,
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 5120,
+                    "original_tl": 5127,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": []
+                }
+            ]
+        },
+        {
+            "ID": 3,
+            "name": "conv_32_32_3_2_1_64_32_s",
+            "type": "function",
+            "pipelined": "yes",
+            "dataflowed": "no",
+            "original_ti": 3081,
+            "original_tl": 3081,
+            "calculated_ti": -1,
+            "calculated_tl": -1,
+            "assume_ti": -1,
+            "assume_tl": -1,
+            "CIs": [],
+            "loops": [
+                {
+                    "name": "T_CI_KK",
+                    "type": "loop",
+                    "trip_count": 3072,
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 3072,
+                    "original_tl": 3080,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": []
+                }
+            ]
+        },
+        {
+            "ID": 4,
+            "name": "cnn_accel_Pipeline_GAP",
+            "type": "function",
+            "pipelined": "yes",
+            "dataflowed": "no",
+            "original_ti": 34,
+            "original_tl": 34,
+            "calculated_ti": -1,
+            "calculated_tl": -1,
+            "assume_ti": -1,
+            "assume_tl": -1,
+            "CIs": [],
+            "loops": [
+                {
+                    "name": "GAP",
+                    "type": "loop",
+                    "trip_count": 32,
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 32,
+                    "original_tl": 33,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": []
+                }
+            ]
+        },
+        {
+            "ID": 5,
+            "name": "cnn_accel_Pipeline_FC_VITIS_LOOP_114_4",
+            "type": "function",
+            "pipelined": "yes",
+            "dataflowed": "no",
+            "original_ti": 168,
+            "original_tl": 168,
+            "calculated_ti": -1,
+            "calculated_tl": -1,
+            "assume_ti": -1,
+            "assume_tl": -1,
+            "CIs": [],
+            "loops": [
+                {
+                    "name": "FC_VITIS_LOOP_114_4",
+                    "type": "loop",
+                    "trip_count": 160,
+                    "pipelined": "yes",
+                    "dataflowed": "no",
+                    "original_ti": 160,
+                    "original_tl": 167,
+                    "calculated_ti": -1,
+                    "calculated_tl": -1,
+                    "assume_ti": -1,
+                    "assume_tl": -1,
+                    "CIs": [],
+                    "loops": []
+                }
+            ]
+        }
+    ],
+    "loops": []
+}

@@ -1,0 +1,46 @@
+
+*** Running vivado
+    with args -log design_1_axi_gpio_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_axi_gpio_0_0.tcl
+
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 30-aug-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Dec 17 13:18:33 2026
+# Process ID         : 20088
+# Current directory  : C:/Users/aless/FPGAs/course_project/inference_build/vivado/inference.runs/design_1_axi_gpio_0_0_synth_1
+# Command line       : vivado.exe -log design_1_axi_gpio_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_axi_gpio_0_0.tcl
+# Log file           : C:/Users/aless/FPGAs/course_project/inference_build/vivado/inference.runs/design_1_axi_gpio_0_0_synth_1/design_1_axi_gpio_0_0.vds
+# Journal file       : C:/Users/aless/FPGAs/course_project/inference_build/vivado/inference.runs/design_1_axi_gpio_0_0_synth_1\vivado.jou
+# Running On         : DESKTOP-BTRCADA
+# Platform           : Windows 10
+# Operating System   : 19045
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i5-11300H @ 3.10GHz
+# CPU Frequency      : 3110 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 25446 MB
+# Swap memory        : 6549 MB
+# Total Virtual      : 31995 MB
+# Available Virtual  : 6921 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Thu Dec 17 13:18:33 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_1_axi_gpio_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:10 . Memory (MB): peak = 608.652 ; gain = 266.641
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/aless/FPGAs/course_project/inference_build/hls/build/cnn_prj/sol/impl/ip'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/aless/FPGAs/course_project/inference_build/hls/build/snn_prj/sol/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.1/Vivado/data/ip'.
+INFO: [IP_Flow 19-4838] Using cached IP synthesis design for IP design_1_axi_gpio_0_0, cache-ID = 4dd7060ab2b842a0.
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 17 13:18:53 2026...

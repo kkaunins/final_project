@@ -1,0 +1,68 @@
+<pragmas>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<8, true>::operator long long" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<64, false>::ap_int_base" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_concat_ref<64, ap_concat_ref<32, ap_int_base<32, false>, 32, ap_int_base<32, false>>, 32, ap_int_base<32, false>>::get" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_concat_ref<64, ap_concat_ref<32, ap_int_base<32, false>, 32, ap_int_base<32, false>>, 32, ap_int_base<32, false>>::ap_concat_ref" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int<8>::ap_int" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_concat_ref<32, ap_int_base<32, false>, 32, ap_int_base<32, false>>::ap_concat_ref" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<96, false>::ap_int_base" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<96, false>::range" off="0" region="0" recursive="0"/>
+<pragma file="../cnn/cnn.cpp" line="32" pragmaType="unroll" parentfunction="conv" factor="-1" skip_exit_check="0"/>
+<pragma file="../cnn/cnn.cpp" line="47" pragmaType="unroll" parentfunction="conv" factor="-1" skip_exit_check="0"/>
+<pragma file="../cnn/cnn.cpp" line="37" pragmaType="pipeline" parentfunction="conv" off="0" ii="1" rewind="0" style=""/>
+<pragma file="../cnn/cnn.cpp" line="41" pragmaType="unroll" parentfunction="conv" factor="-1" skip_exit_check="0"/>
+<pragma file="../cnn/cnn.cpp" line="30" pragmaType="array_partition" parentfunction="conv" dim="1" factor="0" mode="complete" dynamic="0" variable="acc"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<96, false>::ap_int_base" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<64, false>::ap_int_base" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<8, true>::ap_int_base" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::operator," off="0" region="0" recursive="0"/>
+<pragma file="C:/AMDDesignTools/2026.1/Vitis/common/technology/autopilot\etc/ap_common.h" line="522" pragmaType="inline" parentfunction="ssdm_int<8, true>::ssdm_int" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<96, false>::ap_range_ref" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<8, true>::ap_int_base" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<32>::ap_uint" off="0" region="0" recursive="0"/>
+<pragma file="../cnn/cnn.cpp" line="32" pragmaType="unroll" parentfunction="conv" factor="-1" skip_exit_check="0"/>
+<pragma file="../cnn/cnn.cpp" line="47" pragmaType="unroll" parentfunction="conv" factor="-1" skip_exit_check="0"/>
+<pragma file="../cnn/cnn.cpp" line="37" pragmaType="pipeline" parentfunction="conv" off="0" ii="1" rewind="0" style=""/>
+<pragma file="../cnn/cnn.cpp" line="41" pragmaType="unroll" parentfunction="conv" factor="-1" skip_exit_check="0"/>
+<pragma file="../cnn/cnn.cpp" line="30" pragmaType="array_partition" parentfunction="conv" dim="1" factor="0" mode="complete" dynamic="0" variable="acc"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_concat_ref<32, ap_int_base<32, false>, 32, ap_int_base<32, false>>::length" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int<8>::ap_int" off="0" region="0" recursive="0"/>
+<pragma file="../cnn/cnn.cpp" line="32" pragmaType="unroll" parentfunction="conv" factor="-1" skip_exit_check="0"/>
+<pragma file="../cnn/cnn.cpp" line="47" pragmaType="unroll" parentfunction="conv" factor="-1" skip_exit_check="0"/>
+<pragma file="../cnn/cnn.cpp" line="37" pragmaType="pipeline" parentfunction="conv" off="0" ii="1" rewind="0" style=""/>
+<pragma file="../cnn/cnn.cpp" line="41" pragmaType="unroll" parentfunction="conv" factor="-1" skip_exit_check="0"/>
+<pragma file="../cnn/cnn.cpp" line="30" pragmaType="array_partition" parentfunction="conv" dim="1" factor="0" mode="complete" dynamic="0" variable="acc"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<96, false>::get" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_concat_ref<32, ap_int_base<32, false>, 32, ap_int_base<32, false>>::get" off="0" region="0" recursive="0"/>
+<pragma file="../cnn/cnn.cpp" line="115" pragmaType="pipeline" parentfunction="cnn_accel" off="0" ii="1" rewind="0" style=""/>
+<pragma file="../cnn/cnn.cpp" line="103" pragmaType="pipeline" parentfunction="cnn_accel" off="0" ii="1" rewind="0" style=""/>
+<pragma file="../cnn/cnn.cpp" line="105" pragmaType="unroll" parentfunction="cnn_accel" factor="-1" skip_exit_check="0"/>
+<pragma file="../cnn/cnn.cpp" line="98" pragmaType="unroll" parentfunction="cnn_accel" factor="-1" skip_exit_check="0"/>
+<pragma file="../cnn/cnn.cpp" line="83" pragmaType="pipeline" parentfunction="cnn_accel" off="0" ii="3" rewind="0" style=""/>
+<pragma file="../cnn/cnn.cpp" line="86" pragmaType="unroll" parentfunction="cnn_accel" factor="-1" skip_exit_check="0"/>
+<pragma file="../cnn/cnn.cpp" line="56" pragmaType="interface" parentfunction="cnn_accel" mode="s_axilite" port="x" bundle="ctrl" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="../cnn/cnn.cpp" line="57" pragmaType="interface" parentfunction="cnn_accel" mode="s_axilite" port="wsel" bundle="ctrl" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="../cnn/cnn.cpp" line="58" pragmaType="interface" parentfunction="cnn_accel" mode="s_axilite" port="logits" bundle="ctrl" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="../cnn/cnn.cpp" line="59" pragmaType="interface" parentfunction="cnn_accel" mode="s_axilite" port="cls" bundle="ctrl" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="../cnn/cnn.cpp" line="60" pragmaType="interface" parentfunction="cnn_accel" mode="s_axilite" port="" bundle="ctrl" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="../cnn/cnn.cpp" line="62" pragmaType="array_partition" parentfunction="cnn_accel" dim="2" factor="0" mode="complete" dynamic="0" variable="_ZL3CW0"/>
+<pragma file="../cnn/cnn.cpp" line="63" pragmaType="array_partition" parentfunction="cnn_accel" dim="2" factor="0" mode="complete" dynamic="0" variable="_ZL3CW1"/>
+<pragma file="../cnn/cnn.cpp" line="64" pragmaType="array_partition" parentfunction="cnn_accel" dim="2" factor="0" mode="complete" dynamic="0" variable="_ZL3CW2"/>
+<pragma file="../cnn/cnn.cpp" line="65" pragmaType="array_partition" parentfunction="cnn_accel" dim="2" factor="0" mode="complete" dynamic="0" variable="_ZL3CB0"/>
+<pragma file="../cnn/cnn.cpp" line="66" pragmaType="array_partition" parentfunction="cnn_accel" dim="2" factor="0" mode="complete" dynamic="0" variable="_ZL3CB1"/>
+<pragma file="../cnn/cnn.cpp" line="67" pragmaType="array_partition" parentfunction="cnn_accel" dim="2" factor="0" mode="complete" dynamic="0" variable="_ZL3CB2"/>
+<pragma file="../cnn/cnn.cpp" line="73" pragmaType="array_partition" parentfunction="cnn_accel" dim="1" factor="0" mode="complete" dynamic="0" variable="_ZZ9cnn_accelPKjjPiS1_E2a0"/>
+<pragma file="../cnn/cnn.cpp" line="74" pragmaType="array_partition" parentfunction="cnn_accel" dim="1" factor="0" mode="complete" dynamic="0" variable="_ZZ9cnn_accelPKjjPiS1_E2a1"/>
+<pragma file="../cnn/cnn.cpp" line="75" pragmaType="array_partition" parentfunction="cnn_accel" dim="1" factor="0" mode="complete" dynamic="0" variable="_ZZ9cnn_accelPKjjPiS1_E2a2"/>
+<pragma file="../cnn/cnn.cpp" line="76" pragmaType="array_partition" parentfunction="cnn_accel" dim="1" factor="0" mode="complete" dynamic="0" variable="_ZZ9cnn_accelPKjjPiS1_E2a3"/>
+<pragma file="../cnn/cnn.cpp" line="96" pragmaType="array_partition" parentfunction="cnn_accel" dim="1" factor="0" mode="complete" dynamic="0" variable="g"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_concat_ref<32, ap_int_base<32, false>, 32, ap_int_base<32, false>>::operator," off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<96>::ap_uint" off="0" region="0" recursive="0"/>
+<pragma file="C:/AMDDesignTools/2026.1/Vitis/common/technology/autopilot\etc/ap_common.h" line="530" pragmaType="inline" parentfunction="ssdm_int<64, false>::ssdm_int" off="0" region="0" recursive="0"/>
+<pragma file="C:/AMDDesignTools/2026.1/Vitis/common/technology/autopilot\etc/ap_common.h" line="530" pragmaType="inline" parentfunction="ssdm_int<96, false>::ssdm_int" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<8, true>::checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::length" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::ap_int_base" off="0" region="0" recursive="0"/>
+<pragma file="C:/AMDDesignTools/2026.1/Vitis/common/technology/autopilot\etc/ap_common.h" line="530" pragmaType="inline" parentfunction="ssdm_int<32, false>::ssdm_int" off="0" region="0" recursive="0"/>
+</pragmas>

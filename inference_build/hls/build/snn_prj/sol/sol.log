@@ -1,0 +1,382 @@
+==============================================================
+Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2026.1 (64-bit)
+Tool Version Limit: 2026.06
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+==============================================================
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+WARNING: [HLS 200-2149] The 'flow_target' option is deprecated and will be removed in a future release. For 'vivado' value you may simply remove the option for equivalent behavior.
+WARNING: [HLS 200-484] The 'open_solution -flow_target' command is deprecated and will be removed in a future release.
+INFO: [HLS 200-1510] Running: set_part xc7z020clg400-1 
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-1510] Running: create_clock -period 10 -name default 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1510] Running: csim_design 
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [HLS 200-2191] C-Simulation will use clang-16 as the compiler
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-2161] Finished Command csim_design Elapsed time: 00:00:04; Allocated memory: 0.941 MB.
+INFO: [HLS 200-1510] Running: csynth_design 
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.758 seconds; current allocated memory: 164.133 MB.
+INFO: [HLS 200-2191] C-Synthesis will use clang-16 as the compiler
+INFO: [HLS 200-10] Analyzing design file '../snn/snn.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 12.071 seconds; current allocated memory: 167.219 MB.
+INFO: [HLS 200-1995] There were 791 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/snn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_104_7' is marked as complete unroll implied by the pipeline pragma (../snn/snn.cpp:104:31)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_113_8' is marked as complete unroll implied by the pipeline pragma (../snn/snn.cpp:113:31)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_141_11' is marked as complete unroll implied by the pipeline pragma (../snn/snn.cpp:141:32)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_54_1' is marked as complete unroll implied by the pipeline pragma (../snn/snn.cpp:54:26)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_86_5' (../snn/snn.cpp:86:26) in function 'snn_accel' completely with a factor of 6 (../snn/snn.cpp:27:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_95_6' (../snn/snn.cpp:95:26) in function 'snn_accel' completely with a factor of 64 (../snn/snn.cpp:27:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_104_7' (../snn/snn.cpp:104:31) in function 'snn_accel' completely with a factor of 64 (../snn/snn.cpp:27:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_113_8' (../snn/snn.cpp:113:31) in function 'snn_accel' completely with a factor of 64 (../snn/snn.cpp:27:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_121_9' (../snn/snn.cpp:121:27) in function 'snn_accel' completely with a factor of 64 (../snn/snn.cpp:27:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_133_10' (../snn/snn.cpp:133:28) in function 'snn_accel' completely with a factor of 5 (../snn/snn.cpp:27:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_141_11' (../snn/snn.cpp:141:32) in function 'snn_accel' completely with a factor of 5 (../snn/snn.cpp:27:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_148_12' (../snn/snn.cpp:148:28) in function 'snn_accel' completely with a factor of 5 (../snn/snn.cpp:27:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_77_4' (../snn/snn.cpp:77:22) in function 'snn_accel' completely with a factor of 6 (../snn/snn.cpp:27:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_73_3' (../snn/snn.cpp:73:22) in function 'snn_accel' completely with a factor of 5 (../snn/snn.cpp:27:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_69_2' (../snn/snn.cpp:69:22) in function 'snn_accel' completely with a factor of 64 (../snn/snn.cpp:27:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_54_1' (../snn/snn.cpp:54:26) in function 'snn_accel' completely with a factor of 6 (../snn/snn.cpp:27:0)
+INFO: [HLS 200-1995] There were 2,749 instructions in the design after the 'Unroll/Inline' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/snn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,105 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/snn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,907 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/snn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,907 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/snn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-248] Applying array_partition to '_ZZ9snn_accelPKjjPiS1_S1_S1_E2xd': Complete partitioning on dimension 1. (../snn/snn.cpp:40:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZL3SW2': Complete partitioning on dimension 2. (C:/Users/aless/FPGAs/course_project/inference_build/hls/snn/snn_weights.h:12:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZL3SWR': Complete partitioning on dimension 2. (C:/Users/aless/FPGAs/course_project/inference_build/hls/snn/snn_weights.h:11:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZL3SW1': Complete partitioning on dimension 2. (C:/Users/aless/FPGAs/course_project/inference_build/hls/snn/snn_weights.h:10:0)
+INFO: [HLS 214-248] Applying array_partition to 'score': Complete partitioning on dimension 1. (../snn/snn.cpp:60:22)
+INFO: [HLS 214-248] Applying array_partition to 's': Complete partitioning on dimension 1. (../snn/snn.cpp:119:14)
+INFO: [HLS 200-1995] There were 10,219 instructions in the design after the 'Array/Struct' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/snn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,650 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/snn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,650 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/snn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,650 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/snn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,795 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/snn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,795 instructions in the design after the 'Performance' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/snn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-376] Pipelining loop< VITIS_LOOP_155_13> at ../snn/snn.cpp:155:24 due to pipeline_loops threshold
+INFO: [HLS 200-1995] There were 1,653 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/snn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-421] Partitioning small array 'STH' due to array size. (C:/Users/aless/FPGAs/course_project/inference_build/hls/snn/snn_weights.h:14:0)
+INFO: [HLS 214-449] Partitioning array 'SB2' dimension 2 due to constant index. (C:/Users/aless/FPGAs/course_project/inference_build/hls/snn/snn_weights.h:13:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZL3STH': Complete partitioning on dimension 1. (C:/Users/aless/FPGAs/course_project/inference_build/hls/snn/snn_weights.h:14:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZL3SB2': Complete partitioning on dimension 2. (C:/Users/aless/FPGAs/course_project/inference_build/hls/snn/snn_weights.h:13:0)
+INFO: [HLS 200-1995] There were 1,677 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/snn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,654 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/snn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,666 instructions in the design after the 'HW Transforms' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/snn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,546 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/snn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 11.558 seconds; current allocated memory: 170.355 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.007 seconds; current allocated memory: 170.355 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.122 seconds; current allocated memory: 178.336 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.134 seconds; current allocated memory: 180.207 MB.
+WARNING: [XFORM 203-561] Updating loop trip count upper bound from 12 to 6 for loop 'IN' (../snn/snn.cpp:102:1) in function 'snn_accel'.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.489 seconds; current allocated memory: 208.535 MB.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.66 seconds; current allocated memory: 260.613 MB.
+INFO: [HLS 200-2255] Checking Wire Delay Status: Wire Delay Mode is ON
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'snn_accel' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'snn_accel_Pipeline_UNPACK' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'UNPACK'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 2, Final II = 2, Depth = 3, loop 'UNPACK'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.427 seconds; current allocated memory: 265.402 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.034 seconds; current allocated memory: 266.512 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'snn_accel_Pipeline_IN' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'IN'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'IN'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.357 seconds; current allocated memory: 272.527 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.343 seconds; current allocated memory: 272.633 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'snn_accel_Pipeline_REC' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'REC'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 4, loop 'REC'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.491 seconds; current allocated memory: 277.629 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.295 seconds; current allocated memory: 277.836 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'snn_accel_Pipeline_LIST' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'LIST'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'LIST'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.21 seconds; current allocated memory: 278.066 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.055 seconds; current allocated memory: 278.207 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'snn_accel_Pipeline_OUT' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'OUT'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 4, loop 'OUT'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.082 seconds; current allocated memory: 278.840 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.043 seconds; current allocated memory: 278.867 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'snn_accel_Pipeline_VITIS_LOOP_155_13' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_155_13'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_155_13'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.062 seconds; current allocated memory: 279.215 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.034 seconds; current allocated memory: 279.219 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'snn_accel' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.614 seconds; current allocated memory: 289.785 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.348 seconds; current allocated memory: 289.852 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'snn_accel_Pipeline_UNPACK' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'snn_accel_Pipeline_UNPACK' pipeline 'UNPACK' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'snn_accel_Pipeline_UNPACK'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.397 seconds; current allocated memory: 291.809 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'snn_accel_Pipeline_IN' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'snn_accel_Pipeline_IN' pipeline 'IN' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'snn_accel_Pipeline_IN'.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_2_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_3_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_4_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_5_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_6_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_7_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_8_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_9_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_10_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_11_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_12_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_13_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_14_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_15_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_16_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_17_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_18_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_19_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_20_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_21_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_22_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_23_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_24_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_25_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_26_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_27_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_28_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_29_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_30_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_31_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_32_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_33_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_34_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_35_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_36_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_37_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_38_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_39_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_40_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_41_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_42_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_43_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_44_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_45_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_46_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_47_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_48_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_49_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_50_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_51_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_52_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_53_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_54_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_55_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_56_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_57_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_58_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_59_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_60_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_61_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_62_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_IN_p_ZL3SW1_63_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 2.651 seconds; current allocated memory: 298.203 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'snn_accel_Pipeline_REC' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'snn_accel_Pipeline_REC' pipeline 'REC' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'snn_accel_Pipeline_REC'.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_2_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_3_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_4_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_5_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_6_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_7_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_8_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_9_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_10_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_11_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_12_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_13_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_14_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_15_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_16_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_17_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_18_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_19_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_20_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_21_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_22_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_23_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_24_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_25_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_26_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_27_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_28_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_29_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_30_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_31_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_32_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_33_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_34_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_35_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_36_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_37_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_38_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_39_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_40_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_41_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_42_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_43_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_44_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_45_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_46_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_47_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_48_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_49_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_50_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_51_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_52_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_53_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_54_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_55_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_56_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_57_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_58_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_59_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_60_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_61_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_62_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_REC_p_ZL3SWR_63_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 4.017 seconds; current allocated memory: 314.453 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'snn_accel_Pipeline_LIST' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'snn_accel_Pipeline_LIST' pipeline 'LIST' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_129_6_1_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'snn_accel_Pipeline_LIST'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 1.312 seconds; current allocated memory: 329.750 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'snn_accel_Pipeline_OUT' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'snn_accel_Pipeline_OUT' pipeline 'OUT' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'snn_accel_Pipeline_OUT'.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_OUT_p_ZL3SW2_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_OUT_p_ZL3SW2_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_OUT_p_ZL3SW2_2_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_OUT_p_ZL3SW2_3_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_snn_accel_Pipeline_OUT_p_ZL3SW2_4_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.273 seconds; current allocated memory: 329.750 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'snn_accel_Pipeline_VITIS_LOOP_155_13' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'snn_accel_Pipeline_VITIS_LOOP_155_13' pipeline 'VITIS_LOOP_155_13' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_11_3_32_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'snn_accel_Pipeline_VITIS_LOOP_155_13'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.359 seconds; current allocated memory: 331.660 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'snn_accel' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_accel/x' to 's_axilite & ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_accel/wsel' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_accel/scores' to 's_axilite & ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_accel/cls' to 's_axilite & ap_vld'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_accel/n_in' to 's_axilite & ap_vld'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_accel/n_hid' to 's_axilite & ap_vld'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'snn_accel' to 's_axilite & ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Bundling port 'wsel', 'scores', 'cls', 'n_in', 'n_hid', 'x' and 'return' to AXI-Lite port ctrl.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'snn_accel'.
+INFO: [RTMG 210-278] Implementing memory 'snn_accel_snn_accel_unsigned_int_const_unsigned_int_int_int_int_int_xd_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_p_ZL3SB2_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_p_ZL3SB2_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_p_ZL3SB2_2_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_p_ZL3SB2_3_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_accel_p_ZL3SB2_4_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-278] Implementing memory 'snn_accel_prev_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'snn_accel_act_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.573 seconds; current allocated memory: 341.305 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 2 seconds. CPU system time: 2 seconds. Elapsed time: 8.272 seconds; current allocated memory: 368.188 MB.
+INFO: [HLS 200-2225] Wrote inferred directives to file C:/Users/aless/FPGAs/course_project/inference_build/hls/build/snn_prj/sol/syn/inferred_directives.ini
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 3.089 seconds; current allocated memory: 380.461 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for snn_accel.
+INFO: [VLOG 209-307] Generating Verilog RTL for snn_accel.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 145.62 MHz
+INFO: [HLS 200-2161] Finished Command csynth_design Elapsed time: 00:00:51; Allocated memory: 216.383 MB.
+INFO: [HLS 200-1510] Running: export_design -format ip_catalog -vendor sdu.dk -library gesture -version 1.0 -ipname snn_accel 
+INFO: [IMPL 213-8] Exporting RTL as a Vivado IP.
+INFO: [HLS 200-802] Generated output file snn_prj/sol/impl/export.zip
+INFO: [HLS 200-2161] Finished Command export_design Elapsed time: 00:00:24; Allocated memory: 4.371 MB.

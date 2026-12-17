@@ -1,0 +1,16 @@
+# ninja log v5
+9	168	0	CMakeFiles/print_build_info	70873920bc061932
+9	168	0	C:/Users/aless/FPGAs/course_project/inference_build/vitis_ws/inference_pfm/zynq_fsbl/build/CMakeFiles/print_build_info	70873920bc061932
+169	485	8192142220947021	CMakeFiles/fsbl.elf.dir/fsbl_handoff.S.obj	a875820e08e8bcb5
+174	492	8192142221398745	CMakeFiles/fsbl.elf.dir/fsbl_hooks.c.obj	40933a121d17dd8a
+193	605	8192142221876096	CMakeFiles/fsbl.elf.dir/md5.c.obj	e96cefac4072363
+213	610	8192142222466483	CMakeFiles/fsbl.elf.dir/pcap.c.obj	503b2ec859bdc6dc
+200	618	8192142221886096	CMakeFiles/fsbl.elf.dir/nand.c.obj	d69d65a54a6d63f7
+180	624	8192142222476859	CMakeFiles/fsbl.elf.dir/image_mover.c.obj	1098f67d800246d2
+243	625	8192142222371647	CMakeFiles/fsbl.elf.dir/rsa.c.obj	c331476f29ab65fa
+206	642	8192142222903869	CMakeFiles/fsbl.elf.dir/nor.c.obj	5403ba5d6043bf3d
+187	649	8192142223224082	CMakeFiles/fsbl.elf.dir/main.c.obj	42e04b44f9962ee0
+219	650	8192142223116916	CMakeFiles/fsbl.elf.dir/qspi.c.obj	c0ab47c7141ef6be
+259	656	8192142223323325	CMakeFiles/fsbl.elf.dir/ps7_init.c.obj	1d6f90aae2e4eb11
+250	658	8192142223380953	CMakeFiles/fsbl.elf.dir/sd.c.obj	d7cb985a63c125a9
+658	953	8192142225184419	fsbl.elf	3220dc9726629066

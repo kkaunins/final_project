@@ -1,0 +1,10 @@
+INFO: [SIM 2] *************** CSIM start ***************
+   Compiling ../../../../../cnn/tb_cnn.cpp in debug mode
+   Compiling ../../../../../cnn/cnn.cpp in debug mode
+   Generating csim.exe
+set 0 win 0: logits 136 2357 -1515 -630 -927 (expected 136 2357 -1515 -630 -927) class 1
+set 1 win 0: logits 39 2070 -1356 -647 -837 (expected 39 2070 -1356 -647 -837) class 1
+set 2 win 0: logits 92 2433 -1602 -641 -1004 (expected 92 2433 -1602 -641 -1004) class 1
+TEST PASSED (0 mismatches)
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

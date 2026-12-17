@@ -1,0 +1,192 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'snn_accel_Pipeline_LIST'" level="0">
+<item name = "Date">Thu Dec 17 12:57:27 2026
+</item>
+<item name = "Version">2026.1 (Build 6493734 on Jun 16 2026)</item>
+<item name = "Project">snn_prj</item>
+<item name = "Solution">sol (Vivado IP Flow Target)</item>
+<item name = "Product family">zynq</item>
+<item name = "Target device">xc7z020-clg400-1</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">10.00 ns, 5.458 ns, 2.70 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">66, 66, 0.660 us, 0.660 us, 0, 0, loop pipeline stp</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- LIST">64, 64, 1, 1, 1, 64, yes</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Utilization Estimates" level="0">
+<item name = "Summary"><table name="" hasTotal="1">
+<keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="DSP">-, -, -, -, -</column>
+<column name="Expression">-, -, 0, 72, -</column>
+<column name="FIFO">-, -, -, -, -</column>
+<column name="Instance">-, -, 0, 273, -</column>
+<column name="Memory">-, -, -, -, -</column>
+<column name="Multiplexer">-, -, 0, 36, -</column>
+<column name="Register">-, -, 42, -, -</column>
+<specialColumn name="Available">280, 220, 106400, 53200, 0</specialColumn>
+<specialColumn name="Utilization (%)">0, 0, ~0, ~0, 0</specialColumn>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="1">
+<keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="sparsemux_129_6_1_1_1_U398">sparsemux_129_6_1_1_1, 0, 0, 0, 273, 0</column>
+</table>
+</item>
+<item name = "DSP"><table name="" hasTotal="0">
+<keys size="3">Instance, Module, Expression</keys>
+</table>
+</item>
+<item name = "Memory"><table name="" hasTotal="1">
+<keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+</table>
+</item>
+<item name = "FIFO"><table name="" hasTotal="1">
+<keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+</table>
+</item>
+<item name = "Expression"><table name="" hasTotal="1">
+<keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="h_2_fu_725_p2">+, 0, 0, 14, 7, 1</column>
+<column name="ns_1_fu_939_p2">+, 0, 0, 39, 32, 1</column>
+<column name="ap_condition_546">and, 0, 0, 2, 1, 1</column>
+<column name="icmp_ln127_fu_719_p2">icmp, 0, 0, 15, 7, 8</column>
+<column name="ap_enable_pp0">xor, 0, 0, 2, 1, 2</column>
+</table>
+</item>
+<item name = "Multiplexer"><table name="" hasTotal="1">
+<keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+<column name="ap_done_int">9, 2, 1, 2</column>
+<column name="ap_enable_reg_pp0_iter1">9, 2, 1, 2</column>
+<column name="h_fu_294">9, 2, 7, 14</column>
+<column name="ns_fu_298">9, 2, 32, 64</column>
+</table>
+</item>
+<item name = "Register"><table name="" hasTotal="1">
+<keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+<column name="ap_CS_fsm">1, 0, 1, 0</column>
+<column name="ap_done_reg">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter1">1, 0, 1, 0</column>
+<column name="h_fu_294">7, 0, 7, 0</column>
+<column name="ns_fu_298">32, 0, 32, 0</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Interface" level="0">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
+<column name="ap_clk">in, 1, ap_ctrl_hs, snn_accel_Pipeline_LIST, return value</column>
+<column name="ap_rst">in, 1, ap_ctrl_hs, snn_accel_Pipeline_LIST, return value</column>
+<column name="ap_start">in, 1, ap_ctrl_hs, snn_accel_Pipeline_LIST, return value</column>
+<column name="ap_done">out, 1, ap_ctrl_hs, snn_accel_Pipeline_LIST, return value</column>
+<column name="ap_idle">out, 1, ap_ctrl_hs, snn_accel_Pipeline_LIST, return value</column>
+<column name="ap_ready">out, 1, ap_ctrl_hs, snn_accel_Pipeline_LIST, return value</column>
+<column name="icmp280">in, 1, ap_none, icmp280, scalar</column>
+<column name="icmp283">in, 1, ap_none, icmp283, scalar</column>
+<column name="icmp286">in, 1, ap_none, icmp286, scalar</column>
+<column name="icmp289">in, 1, ap_none, icmp289, scalar</column>
+<column name="icmp292">in, 1, ap_none, icmp292, scalar</column>
+<column name="icmp295">in, 1, ap_none, icmp295, scalar</column>
+<column name="icmp298">in, 1, ap_none, icmp298, scalar</column>
+<column name="icmp301">in, 1, ap_none, icmp301, scalar</column>
+<column name="icmp304">in, 1, ap_none, icmp304, scalar</column>
+<column name="icmp307">in, 1, ap_none, icmp307, scalar</column>
+<column name="icmp310">in, 1, ap_none, icmp310, scalar</column>
+<column name="icmp313">in, 1, ap_none, icmp313, scalar</column>
+<column name="icmp316">in, 1, ap_none, icmp316, scalar</column>
+<column name="icmp319">in, 1, ap_none, icmp319, scalar</column>
+<column name="icmp322">in, 1, ap_none, icmp322, scalar</column>
+<column name="icmp325">in, 1, ap_none, icmp325, scalar</column>
+<column name="icmp328">in, 1, ap_none, icmp328, scalar</column>
+<column name="icmp331">in, 1, ap_none, icmp331, scalar</column>
+<column name="icmp334">in, 1, ap_none, icmp334, scalar</column>
+<column name="icmp337">in, 1, ap_none, icmp337, scalar</column>
+<column name="icmp340">in, 1, ap_none, icmp340, scalar</column>
+<column name="icmp343">in, 1, ap_none, icmp343, scalar</column>
+<column name="icmp346">in, 1, ap_none, icmp346, scalar</column>
+<column name="icmp349">in, 1, ap_none, icmp349, scalar</column>
+<column name="icmp352">in, 1, ap_none, icmp352, scalar</column>
+<column name="icmp355">in, 1, ap_none, icmp355, scalar</column>
+<column name="icmp358">in, 1, ap_none, icmp358, scalar</column>
+<column name="icmp361">in, 1, ap_none, icmp361, scalar</column>
+<column name="icmp364">in, 1, ap_none, icmp364, scalar</column>
+<column name="icmp367">in, 1, ap_none, icmp367, scalar</column>
+<column name="icmp370">in, 1, ap_none, icmp370, scalar</column>
+<column name="icmp373">in, 1, ap_none, icmp373, scalar</column>
+<column name="icmp376">in, 1, ap_none, icmp376, scalar</column>
+<column name="icmp379">in, 1, ap_none, icmp379, scalar</column>
+<column name="icmp382">in, 1, ap_none, icmp382, scalar</column>
+<column name="icmp385">in, 1, ap_none, icmp385, scalar</column>
+<column name="icmp388">in, 1, ap_none, icmp388, scalar</column>
+<column name="icmp391">in, 1, ap_none, icmp391, scalar</column>
+<column name="icmp394">in, 1, ap_none, icmp394, scalar</column>
+<column name="icmp397">in, 1, ap_none, icmp397, scalar</column>
+<column name="icmp400">in, 1, ap_none, icmp400, scalar</column>
+<column name="icmp403">in, 1, ap_none, icmp403, scalar</column>
+<column name="icmp406">in, 1, ap_none, icmp406, scalar</column>
+<column name="icmp409">in, 1, ap_none, icmp409, scalar</column>
+<column name="icmp412">in, 1, ap_none, icmp412, scalar</column>
+<column name="icmp415">in, 1, ap_none, icmp415, scalar</column>
+<column name="icmp418">in, 1, ap_none, icmp418, scalar</column>
+<column name="icmp421">in, 1, ap_none, icmp421, scalar</column>
+<column name="icmp424">in, 1, ap_none, icmp424, scalar</column>
+<column name="icmp427">in, 1, ap_none, icmp427, scalar</column>
+<column name="icmp430">in, 1, ap_none, icmp430, scalar</column>
+<column name="icmp433">in, 1, ap_none, icmp433, scalar</column>
+<column name="icmp436">in, 1, ap_none, icmp436, scalar</column>
+<column name="icmp439">in, 1, ap_none, icmp439, scalar</column>
+<column name="icmp442">in, 1, ap_none, icmp442, scalar</column>
+<column name="icmp445">in, 1, ap_none, icmp445, scalar</column>
+<column name="icmp448">in, 1, ap_none, icmp448, scalar</column>
+<column name="icmp451">in, 1, ap_none, icmp451, scalar</column>
+<column name="icmp454">in, 1, ap_none, icmp454, scalar</column>
+<column name="icmp457">in, 1, ap_none, icmp457, scalar</column>
+<column name="icmp460">in, 1, ap_none, icmp460, scalar</column>
+<column name="icmp463">in, 1, ap_none, icmp463, scalar</column>
+<column name="icmp466">in, 1, ap_none, icmp466, scalar</column>
+<column name="icmp469">in, 1, ap_none, icmp469, scalar</column>
+<column name="cur_address0">out, 6, ap_memory, cur, array</column>
+<column name="cur_ce0">out, 1, ap_memory, cur, array</column>
+<column name="cur_we0">out, 1, ap_memory, cur, array</column>
+<column name="cur_d0">out, 6, ap_memory, cur, array</column>
+<column name="ns_out">out, 32, ap_vld, ns_out, pointer</column>
+<column name="ns_out_ap_vld">out, 1, ap_vld, ns_out, pointer</column>
+</table>
+</item>
+</section>
+</profile>

@@ -1,0 +1,138 @@
+
+
+================================================================
+== Vitis HLS Report for 'conv_6_16_5_2_2_256_128_s'
+================================================================
+* Date:           Thu Dec 17 12:55:48 2026
+
+* Version:        2026.1 (Build 6493734 on Jun 16 2026)
+* Project:        cnn_prj
+* Solution:       sol (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.084 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+------+------+---------+
+    |  Latency (cycles) |   Latency (absolute)  |   Interval  | Pipeline|
+    |   min   |   max   |    min    |    max    |  min |  max |   Type  |
+    +---------+---------+-----------+-----------+------+------+---------+
+    |     3850|     3850|  38.500 us|  38.500 us|  3850|  3850|       no|
+    +---------+---------+-----------+-----------+------+------+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 2
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 3.32>
+ST_1 : Operation 3 [1/1] (0.00ns)   --->   "%set_read = read i2 @_ssdm_op_Read.ap_auto.i2, i2 %set" [../cnn/cnn.cpp:24]   --->   Operation 3 'read' 'set_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%trunc_ln42 = trunc i2 %set_read" [../cnn/cnn.cpp:42]   --->   Operation 4 'trunc' 'trunc_ln42' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%tmp = bitconcatenate i3 @_ssdm_op_BitConcatenate.i3.i2.i1, i2 %set_read, i1 0" [../cnn/cnn.cpp:42]   --->   Operation 5 'bitconcatenate' 'tmp' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%tmp_34 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i1.i3, i1 %trunc_ln42, i3 0" [../cnn/cnn.cpp:42]   --->   Operation 6 'bitconcatenate' 'tmp_34' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%zext_ln42 = zext i3 %tmp" [../cnn/cnn.cpp:42]   --->   Operation 7 'zext' 'zext_ln42' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (1.73ns)   --->   "%sub_ln33 = sub i4 %tmp_34, i4 %zext_ln42" [../cnn/cnn.cpp:33]   --->   Operation 8 'sub' 'sub_ln33' <Predicate = true> <Delay = 1.73> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 9 [1/1] (1.58ns)   --->   "%zext_ln = sparsemux i9 @_ssdm_op_SparseMux.ap_auto.3i9.i9.i2, i2 0, i9 179, i2 1, i9 379, i2 2, i9 265, i9 0, i2 %set_read" [../cnn/cnn.cpp:33]   --->   Operation 9 'sparsemux' 'zext_ln' <Predicate = true> <Delay = 1.58> <CoreInst = "OneHotSparseMux_HasDef">   --->   Core 140 'OneHotSparseMux_HasDef' <Latency = 0> <II = 1> <Delay = 1.58> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 10 [1/1] (1.58ns)   --->   "%tmp_1 = sparsemux i10 @_ssdm_op_SparseMux.ap_auto.3i10.i10.i2, i2 0, i10 632, i2 1, i10 637, i2 2, i10 963, i10 0, i2 %set_read" [../cnn/cnn.cpp:33]   --->   Operation 10 'sparsemux' 'tmp_1' <Predicate = true> <Delay = 1.58> <CoreInst = "OneHotSparseMux_HasDef">   --->   Core 140 'OneHotSparseMux_HasDef' <Latency = 0> <II = 1> <Delay = 1.58> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 11 [1/1] (1.58ns)   --->   "%zext_ln33_1 = sparsemux i10 @_ssdm_op_SparseMux.ap_auto.3i10.i10.i2, i2 0, i10 608, i2 1, i10 495, i2 2, i10 737, i10 0, i2 %set_read" [../cnn/cnn.cpp:33]   --->   Operation 11 'sparsemux' 'zext_ln33_1' <Predicate = true> <Delay = 1.58> <CoreInst = "OneHotSparseMux_HasDef">   --->   Core 140 'OneHotSparseMux_HasDef' <Latency = 0> <II = 1> <Delay = 1.58> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 12 [1/1] (1.58ns)   --->   "%tmp_3 = sparsemux i10 @_ssdm_op_SparseMux.ap_auto.3i10.i10.i2, i2 0, i10 564, i2 1, i10 803, i2 2, i10 521, i10 0, i2 %set_read" [../cnn/cnn.cpp:33]   --->   Operation 12 'sparsemux' 'tmp_3' <Predicate = true> <Delay = 1.58> <CoreInst = "OneHotSparseMux_HasDef">   --->   Core 140 'OneHotSparseMux_HasDef' <Latency = 0> <II = 1> <Delay = 1.58> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 13 [1/1] (1.58ns)   --->   "%tmp_4 = sparsemux i10 @_ssdm_op_SparseMux.ap_auto.3i10.i10.i2, i2 0, i10 378, i2 1, i10 988, i2 2, i10 46, i10 0, i2 %set_read" [../cnn/cnn.cpp:33]   --->   Operation 13 'sparsemux' 'tmp_4' <Predicate = true> <Delay = 1.58> <CoreInst = "OneHotSparseMux_HasDef">   --->   Core 140 'OneHotSparseMux_HasDef' <Latency = 0> <II = 1> <Delay = 1.58> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 14 [1/1] (1.58ns)   --->   "%zext_ln33_3 = sparsemux i12 @_ssdm_op_SparseMux.ap_auto.3i12.i12.i2, i2 0, i12 2974, i2 1, i12 2852, i2 2, i12 3021, i12 0, i2 %set_read" [../cnn/cnn.cpp:33]   --->   Operation 14 'sparsemux' 'zext_ln33_3' <Predicate = true> <Delay = 1.58> <CoreInst = "OneHotSparseMux_HasDef">   --->   Core 140 'OneHotSparseMux_HasDef' <Latency = 0> <II = 1> <Delay = 1.58> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 15 [1/1] (1.58ns)   --->   "%zext_ln33_4 = sparsemux i11 @_ssdm_op_SparseMux.ap_auto.3i11.i11.i2, i2 0, i11 826, i2 1, i11 1129, i2 2, i11 1094, i11 0, i2 %set_read" [../cnn/cnn.cpp:33]   --->   Operation 15 'sparsemux' 'zext_ln33_4' <Predicate = true> <Delay = 1.58> <CoreInst = "OneHotSparseMux_HasDef">   --->   Core 140 'OneHotSparseMux_HasDef' <Latency = 0> <II = 1> <Delay = 1.58> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 16 [1/1] (1.58ns)   --->   "%zext_ln33_5 = sparsemux i12 @_ssdm_op_SparseMux.ap_auto.3i12.i12.i2, i2 0, i12 2095, i2 1, i12 1932, i2 2, i12 2062, i12 0, i2 %set_read" [../cnn/cnn.cpp:33]   --->   Operation 16 'sparsemux' 'zext_ln33_5' <Predicate = true> <Delay = 1.58> <CoreInst = "OneHotSparseMux_HasDef">   --->   Core 140 'OneHotSparseMux_HasDef' <Latency = 0> <II = 1> <Delay = 1.58> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 17 [1/1] (1.58ns)   --->   "%zext_ln33_6 = sparsemux i10 @_ssdm_op_SparseMux.ap_auto.3i10.i10.i2, i2 0, i10 988, i2 1, i10 526, i2 2, i10 630, i10 0, i2 %set_read" [../cnn/cnn.cpp:33]   --->   Operation 17 'sparsemux' 'zext_ln33_6' <Predicate = true> <Delay = 1.58> <CoreInst = "OneHotSparseMux_HasDef">   --->   Core 140 'OneHotSparseMux_HasDef' <Latency = 0> <II = 1> <Delay = 1.58> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 18 [1/1] (1.58ns)   --->   "%tmp_9 = sparsemux i12 @_ssdm_op_SparseMux.ap_auto.3i12.i12.i2, i2 0, i12 2750, i2 1, i12 2388, i2 2, i12 2500, i12 0, i2 %set_read" [../cnn/cnn.cpp:33]   --->   Operation 18 'sparsemux' 'tmp_9' <Predicate = true> <Delay = 1.58> <CoreInst = "OneHotSparseMux_HasDef">   --->   Core 140 'OneHotSparseMux_HasDef' <Latency = 0> <II = 1> <Delay = 1.58> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 19 [1/1] (1.58ns)   --->   "%tmp_s = sparsemux i11 @_ssdm_op_SparseMux.ap_auto.3i11.i11.i2, i2 0, i11 1441, i2 1, i11 1543, i2 2, i11 1596, i11 0, i2 %set_read" [../cnn/cnn.cpp:33]   --->   Operation 19 'sparsemux' 'tmp_s' <Predicate = true> <Delay = 1.58> <CoreInst = "OneHotSparseMux_HasDef">   --->   Core 140 'OneHotSparseMux_HasDef' <Latency = 0> <II = 1> <Delay = 1.58> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 20 [1/1] (1.58ns)   --->   "%tmp_2 = sparsemux i11 @_ssdm_op_SparseMux.ap_auto.3i11.i11.i2, i2 0, i11 1400, i2 1, i11 1419, i2 2, i11 1221, i11 0, i2 %set_read" [../cnn/cnn.cpp:33]   --->   Operation 20 'sparsemux' 'tmp_2' <Predicate = true> <Delay = 1.58> <CoreInst = "OneHotSparseMux_HasDef">   --->   Core 140 'OneHotSparseMux_HasDef' <Latency = 0> <II = 1> <Delay = 1.58> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 21 [1/1] (1.58ns)   --->   "%tmp_5 = sparsemux i10 @_ssdm_op_SparseMux.ap_auto.3i10.i10.i2, i2 0, i10 543, i2 1, i10 619, i2 2, i10 537, i10 0, i2 %set_read" [../cnn/cnn.cpp:33]   --->   Operation 21 'sparsemux' 'tmp_5' <Predicate = true> <Delay = 1.58> <CoreInst = "OneHotSparseMux_HasDef">   --->   Core 140 'OneHotSparseMux_HasDef' <Latency = 0> <II = 1> <Delay = 1.58> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 22 [1/1] (1.58ns)   --->   "%tmp_6 = sparsemux i11 @_ssdm_op_SparseMux.ap_auto.3i11.i11.i2, i2 0, i11 1500, i2 1, i11 2, i2 2, i11 73, i11 0, i2 %set_read" [../cnn/cnn.cpp:33]   --->   Operation 22 'sparsemux' 'tmp_6' <Predicate = true> <Delay = 1.58> <CoreInst = "OneHotSparseMux_HasDef">   --->   Core 140 'OneHotSparseMux_HasDef' <Latency = 0> <II = 1> <Delay = 1.58> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 23 [1/1] (1.58ns)   --->   "%zext_ln33_8 = sparsemux i12 @_ssdm_op_SparseMux.ap_auto.3i12.i12.i2, i2 0, i12 1956, i2 1, i12 2013, i2 2, i12 2114, i12 0, i2 %set_read" [../cnn/cnn.cpp:33]   --->   Operation 23 'sparsemux' 'zext_ln33_8' <Predicate = true> <Delay = 1.58> <CoreInst = "OneHotSparseMux_HasDef">   --->   Core 140 'OneHotSparseMux_HasDef' <Latency = 0> <II = 1> <Delay = 1.58> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 24 [1/1] (1.58ns)   --->   "%zext_ln1 = sparsemux i9 @_ssdm_op_SparseMux.ap_auto.3i9.i9.i2, i2 0, i9 187, i2 1, i9 279, i2 2, i9 279, i9 0, i2 %set_read" [../cnn/cnn.cpp:28]   --->   Operation 24 'sparsemux' 'zext_ln1' <Predicate = true> <Delay = 1.58> <CoreInst = "OneHotSparseMux_HasDef">   --->   Core 140 'OneHotSparseMux_HasDef' <Latency = 0> <II = 1> <Delay = 1.58> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 25 [2/2] (1.58ns)   --->   "%call_ln28 = call void @conv<6, 16, 5, 2, 2, 256, 128>_Pipeline_T_CI_KK, i9 %zext_ln1, i12 %zext_ln33_8, i11 %tmp_6, i10 %tmp_5, i11 %tmp_2, i11 %tmp_s, i12 %tmp_9, i10 %zext_ln33_6, i12 %zext_ln33_5, i11 %zext_ln33_4, i12 %zext_ln33_3, i10 %tmp_4, i10 %tmp_3, i10 %zext_ln33_1, i10 %tmp_1, i9 %zext_ln, i4 %sub_ln33, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_6, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_7, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_8, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_9, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_10, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_11, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_12, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_13, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_14, i7 %p_ZZ9cnn_accelPKjjPiS1_E2a1_10, i7 %p_ZZ9cnn_accelPKjjPiS1_E2a1_11, i7 %p_ZZ9cnn_accelPKjjPiS1_E2a1_12, i7 %p_ZZ9cnn_accelPKjjPiS1_E2a1_13, i7 %p_ZZ9cnn_accelPKjjPiS1_E2a1_14, i7 %p_ZZ9cnn_accelPKjjPiS1_E2a1_15, i8 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a0, i8 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a0_1, i8 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a0_2, i8 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a0_3, i8 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a0_4, i8 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a0_5, i8 %p_ZL3CW0_0, i8 %p_ZL3CW0_1, i8 %p_ZL3CW0_2, i8 %p_ZL3CW0_3, i8 %p_ZL3CW0_4, i8 %p_ZL3CW0_5, i8 %p_ZL3CW0_6, i8 %p_ZL3CW0_7, i8 %p_ZL3CW0_8, i8 %p_ZL3CW0_9, i8 %p_ZL3CW0_10, i8 %p_ZL3CW0_11, i8 %p_ZL3CW0_12, i8 %p_ZL3CW0_13, i8 %p_ZL3CW0_14, i8 %p_ZL3CW0_15" [../cnn/cnn.cpp:28]   --->   Operation 25 'call' 'call_ln28' <Predicate = true> <Delay = 1.58> <CoreType = "Generic">   --->   Generic Core
+
+State 2 <SV = 1> <Delay = 0.00>
+ST_2 : Operation 26 [1/2] (0.00ns)   --->   "%call_ln28 = call void @conv<6, 16, 5, 2, 2, 256, 128>_Pipeline_T_CI_KK, i9 %zext_ln1, i12 %zext_ln33_8, i11 %tmp_6, i10 %tmp_5, i11 %tmp_2, i11 %tmp_s, i12 %tmp_9, i10 %zext_ln33_6, i12 %zext_ln33_5, i11 %zext_ln33_4, i12 %zext_ln33_3, i10 %tmp_4, i10 %tmp_3, i10 %zext_ln33_1, i10 %tmp_1, i9 %zext_ln, i4 %sub_ln33, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_6, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_7, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_8, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_9, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_10, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_11, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_12, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_13, i7 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_14, i7 %p_ZZ9cnn_accelPKjjPiS1_E2a1_10, i7 %p_ZZ9cnn_accelPKjjPiS1_E2a1_11, i7 %p_ZZ9cnn_accelPKjjPiS1_E2a1_12, i7 %p_ZZ9cnn_accelPKjjPiS1_E2a1_13, i7 %p_ZZ9cnn_accelPKjjPiS1_E2a1_14, i7 %p_ZZ9cnn_accelPKjjPiS1_E2a1_15, i8 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a0, i8 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a0_1, i8 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a0_2, i8 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a0_3, i8 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a0_4, i8 %cnn_accel_unsigned_int_const_unsigned_int_int_int_a0_5, i8 %p_ZL3CW0_0, i8 %p_ZL3CW0_1, i8 %p_ZL3CW0_2, i8 %p_ZL3CW0_3, i8 %p_ZL3CW0_4, i8 %p_ZL3CW0_5, i8 %p_ZL3CW0_6, i8 %p_ZL3CW0_7, i8 %p_ZL3CW0_8, i8 %p_ZL3CW0_9, i8 %p_ZL3CW0_10, i8 %p_ZL3CW0_11, i8 %p_ZL3CW0_12, i8 %p_ZL3CW0_13, i8 %p_ZL3CW0_14, i8 %p_ZL3CW0_15" [../cnn/cnn.cpp:28]   --->   Operation 26 'call' 'call_ln28' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_2 : Operation 27 [1/1] (0.00ns)   --->   "%ret_ln52 = ret" [../cnn/cnn.cpp:52]   --->   Operation 27 'ret' 'ret_ln52' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 10.000ns, clock uncertainty: 2.700ns.
+
+ <State 1>: 3.323ns
+The critical path consists of the following:
+	wire read operation ('set_read', ../cnn/cnn.cpp:24) on port 'set' (../cnn/cnn.cpp:24) [40]  (0.000 ns)
+	'sub' operation 4 bit ('sub_ln33', ../cnn/cnn.cpp:33) [45]  (1.735 ns)
+	'call' operation ('call_ln28', ../cnn/cnn.cpp:28) to 'conv<6, 16, 5, 2, 2, 256, 128>_Pipeline_T_CI_KK' [62]  (1.588 ns)
+
+ <State 2>: 0.000ns
+The critical path consists of the following:
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

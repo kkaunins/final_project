@@ -1,0 +1,214 @@
+
+
+================================================================
+== Vitis HLS Report for 'snn_accel_Pipeline_LIST'
+================================================================
+* Date:           Thu Dec 17 12:57:27 2026
+
+* Version:        2026.1 (Build 6493734 on Jun 16 2026)
+* Project:        snn_prj
+* Solution:       sol (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  5.458 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+-------------------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval |      Pipeline     |
+    |   min   |   max   |    min   |    max   | min | max |        Type       |
+    +---------+---------+----------+----------+-----+-----+-------------------+
+    |       66|       66|  0.660 us|  0.660 us|    0|    0|  loop pipeline stp|
+    +---------+---------+----------+----------+-----+-----+-------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +----------+---------+---------+----------+-----------+-----------+------+----------+
+        |          |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        | Loop Name|   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +----------+---------+---------+----------+-----------+-----------+------+----------+
+        |- LIST    |       64|       64|         1|          1|          1|    64|       yes|
+        +----------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     72|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    -|       0|    273|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|     36|    -|
+|Register         |        -|    -|      42|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    0|      42|    381|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    0|      ~0|     ~0|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +----------------------------+-----------------------+---------+----+---+-----+-----+
+    |          Instance          |         Module        | BRAM_18K| DSP| FF| LUT | URAM|
+    +----------------------------+-----------------------+---------+----+---+-----+-----+
+    |sparsemux_129_6_1_1_1_U398  |sparsemux_129_6_1_1_1  |        0|   0|  0|  273|    0|
+    +----------------------------+-----------------------+---------+----+---+-----+-----+
+    |Total                       |                       |        0|   0|  0|  273|    0|
+    +----------------------------+-----------------------+---------+----+---+-----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +----------------------+----------+----+---+----+------------+------------+
+    |     Variable Name    | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +----------------------+----------+----+---+----+------------+------------+
+    |h_2_fu_725_p2         |         +|   0|  0|  14|           7|           1|
+    |ns_1_fu_939_p2        |         +|   0|  0|  39|          32|           1|
+    |ap_condition_546      |       and|   0|  0|   2|           1|           1|
+    |icmp_ln127_fu_719_p2  |      icmp|   0|  0|  15|           7|           8|
+    |ap_enable_pp0         |       xor|   0|  0|   2|           1|           2|
+    +----------------------+----------+----+---+----+------------+------------+
+    |Total                 |          |   0|  0|  72|          48|          13|
+    +----------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------------+----+-----------+-----+-----------+
+    |           Name          | LUT| Input Size| Bits| Total Bits|
+    +-------------------------+----+-----------+-----+-----------+
+    |ap_done_int              |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1  |   9|          2|    1|          2|
+    |h_fu_294                 |   9|          2|    7|         14|
+    |ns_fu_298                |   9|          2|   32|         64|
+    +-------------------------+----+-----------+-----+-----------+
+    |Total                    |  36|          8|   41|         82|
+    +-------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------------------+----+----+-----+-----------+
+    |           Name          | FF | LUT| Bits| Const Bits|
+    +-------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                |   1|   0|    1|          0|
+    |ap_done_reg              |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1  |   1|   0|    1|          0|
+    |h_fu_294                 |   7|   0|    7|          0|
+    |ns_fu_298                |  32|   0|   32|          0|
+    +-------------------------+----+----+-----+-----------+
+    |Total                    |  42|   0|   42|          0|
+    +-------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++---------------+-----+-----+------------+-------------------------+--------------+
+|   RTL Ports   | Dir | Bits|  Protocol  |      Source Object      |    C Type    |
++---------------+-----+-----+------------+-------------------------+--------------+
+|ap_clk         |   in|    1|  ap_ctrl_hs|  snn_accel_Pipeline_LIST|  return value|
+|ap_rst         |   in|    1|  ap_ctrl_hs|  snn_accel_Pipeline_LIST|  return value|
+|ap_start       |   in|    1|  ap_ctrl_hs|  snn_accel_Pipeline_LIST|  return value|
+|ap_done        |  out|    1|  ap_ctrl_hs|  snn_accel_Pipeline_LIST|  return value|
+|ap_idle        |  out|    1|  ap_ctrl_hs|  snn_accel_Pipeline_LIST|  return value|
+|ap_ready       |  out|    1|  ap_ctrl_hs|  snn_accel_Pipeline_LIST|  return value|
+|icmp280        |   in|    1|     ap_none|                  icmp280|        scalar|
+|icmp283        |   in|    1|     ap_none|                  icmp283|        scalar|
+|icmp286        |   in|    1|     ap_none|                  icmp286|        scalar|
+|icmp289        |   in|    1|     ap_none|                  icmp289|        scalar|
+|icmp292        |   in|    1|     ap_none|                  icmp292|        scalar|
+|icmp295        |   in|    1|     ap_none|                  icmp295|        scalar|
+|icmp298        |   in|    1|     ap_none|                  icmp298|        scalar|
+|icmp301        |   in|    1|     ap_none|                  icmp301|        scalar|
+|icmp304        |   in|    1|     ap_none|                  icmp304|        scalar|
+|icmp307        |   in|    1|     ap_none|                  icmp307|        scalar|
+|icmp310        |   in|    1|     ap_none|                  icmp310|        scalar|
+|icmp313        |   in|    1|     ap_none|                  icmp313|        scalar|
+|icmp316        |   in|    1|     ap_none|                  icmp316|        scalar|
+|icmp319        |   in|    1|     ap_none|                  icmp319|        scalar|
+|icmp322        |   in|    1|     ap_none|                  icmp322|        scalar|
+|icmp325        |   in|    1|     ap_none|                  icmp325|        scalar|
+|icmp328        |   in|    1|     ap_none|                  icmp328|        scalar|
+|icmp331        |   in|    1|     ap_none|                  icmp331|        scalar|
+|icmp334        |   in|    1|     ap_none|                  icmp334|        scalar|
+|icmp337        |   in|    1|     ap_none|                  icmp337|        scalar|
+|icmp340        |   in|    1|     ap_none|                  icmp340|        scalar|
+|icmp343        |   in|    1|     ap_none|                  icmp343|        scalar|
+|icmp346        |   in|    1|     ap_none|                  icmp346|        scalar|
+|icmp349        |   in|    1|     ap_none|                  icmp349|        scalar|
+|icmp352        |   in|    1|     ap_none|                  icmp352|        scalar|
+|icmp355        |   in|    1|     ap_none|                  icmp355|        scalar|
+|icmp358        |   in|    1|     ap_none|                  icmp358|        scalar|
+|icmp361        |   in|    1|     ap_none|                  icmp361|        scalar|
+|icmp364        |   in|    1|     ap_none|                  icmp364|        scalar|
+|icmp367        |   in|    1|     ap_none|                  icmp367|        scalar|
+|icmp370        |   in|    1|     ap_none|                  icmp370|        scalar|
+|icmp373        |   in|    1|     ap_none|                  icmp373|        scalar|
+|icmp376        |   in|    1|     ap_none|                  icmp376|        scalar|
+|icmp379        |   in|    1|     ap_none|                  icmp379|        scalar|
+|icmp382        |   in|    1|     ap_none|                  icmp382|        scalar|
+|icmp385        |   in|    1|     ap_none|                  icmp385|        scalar|
+|icmp388        |   in|    1|     ap_none|                  icmp388|        scalar|
+|icmp391        |   in|    1|     ap_none|                  icmp391|        scalar|
+|icmp394        |   in|    1|     ap_none|                  icmp394|        scalar|
+|icmp397        |   in|    1|     ap_none|                  icmp397|        scalar|
+|icmp400        |   in|    1|     ap_none|                  icmp400|        scalar|
+|icmp403        |   in|    1|     ap_none|                  icmp403|        scalar|
+|icmp406        |   in|    1|     ap_none|                  icmp406|        scalar|
+|icmp409        |   in|    1|     ap_none|                  icmp409|        scalar|
+|icmp412        |   in|    1|     ap_none|                  icmp412|        scalar|
+|icmp415        |   in|    1|     ap_none|                  icmp415|        scalar|
+|icmp418        |   in|    1|     ap_none|                  icmp418|        scalar|
+|icmp421        |   in|    1|     ap_none|                  icmp421|        scalar|
+|icmp424        |   in|    1|     ap_none|                  icmp424|        scalar|
+|icmp427        |   in|    1|     ap_none|                  icmp427|        scalar|
+|icmp430        |   in|    1|     ap_none|                  icmp430|        scalar|
+|icmp433        |   in|    1|     ap_none|                  icmp433|        scalar|
+|icmp436        |   in|    1|     ap_none|                  icmp436|        scalar|
+|icmp439        |   in|    1|     ap_none|                  icmp439|        scalar|
+|icmp442        |   in|    1|     ap_none|                  icmp442|        scalar|
+|icmp445        |   in|    1|     ap_none|                  icmp445|        scalar|
+|icmp448        |   in|    1|     ap_none|                  icmp448|        scalar|
+|icmp451        |   in|    1|     ap_none|                  icmp451|        scalar|
+|icmp454        |   in|    1|     ap_none|                  icmp454|        scalar|
+|icmp457        |   in|    1|     ap_none|                  icmp457|        scalar|
+|icmp460        |   in|    1|     ap_none|                  icmp460|        scalar|
+|icmp463        |   in|    1|     ap_none|                  icmp463|        scalar|
+|icmp466        |   in|    1|     ap_none|                  icmp466|        scalar|
+|icmp469        |   in|    1|     ap_none|                  icmp469|        scalar|
+|cur_address0   |  out|    6|   ap_memory|                      cur|         array|
+|cur_ce0        |  out|    1|   ap_memory|                      cur|         array|
+|cur_we0        |  out|    1|   ap_memory|                      cur|         array|
+|cur_d0         |  out|    6|   ap_memory|                      cur|         array|
+|ns_out         |  out|   32|      ap_vld|                   ns_out|       pointer|
+|ns_out_ap_vld  |  out|    1|      ap_vld|                   ns_out|       pointer|
++---------------+-----+-----+------------+-------------------------+--------------+
+

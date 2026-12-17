@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="snn_accel.wdb" id="1">
+         <top_modules>
+            <top_module name="apa_snn_accel_top" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0ns"></ZoomStartTime>
+      <ZoomEndTime time="2000ns"></ZoomEndTime>
+      <Cursor1Time time="0ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="257"></NameColumnWidth>
+      <ValueColumnWidth column_width="84"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="2" />
+   <wvobject type="group" fp_name="HLS Process Summary Group">
+      <obj_property name="label">HLS Process Summary</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject type="group" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel//AESL_inst_snn_accel_activity">
+         <obj_property name="label">AESL_inst_snn_accel_activity</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <obj_property name="UseFullPath">true</obj_property>
+         <obj_property name="ElementShortName">AESL_inst_snn_accel_activity</obj_property>
+         <obj_property name="ObjectShortName">AESL_inst_snn_accel_activity</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+         <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+         <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+         <obj_property name="CustomSignalColor">turquoise</obj_property>
+         <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+         <obj_property name="Render_Data">/apatb_snn_accel_top/AESL_inst_snn_accel//AESL_inst_snn_accel_activity.dataflowTxWaveData.Cycles</obj_property>
+         <obj_property name="Value_Data">/apatb_snn_accel_top/AESL_inst_snn_accel//AESL_inst_snn_accel_activity.dataflowTxWaveData.OutStanding</obj_property>
+         <obj_property name="Detail_Data">/apatb_snn_accel_top/AESL_inst_snn_accel//AESL_inst_snn_accel_activity.dataflowTxTooltipData</obj_property>
+         <wvobject type="group" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_UNPACK_fu_1693/grp_snn_accel_Pipeline_UNPACK_fu_1693_activity">
+            <obj_property name="label">grp_snn_accel_Pipeline_UNPACK_fu_1693_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_snn_accel_Pipeline_UNPACK_fu_1693_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_snn_accel_Pipeline_UNPACK_fu_1693_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_UNPACK_fu_1693/grp_snn_accel_Pipeline_UNPACK_fu_1693_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_UNPACK_fu_1693/grp_snn_accel_Pipeline_UNPACK_fu_1693_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_UNPACK_fu_1693/grp_snn_accel_Pipeline_UNPACK_fu_1693_activity.dataflowTxTooltipData</obj_property>
+         </wvobject>
+         <wvobject type="group" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711/grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711_activity">
+            <obj_property name="label">grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711/grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711/grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711/grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711_activity.dataflowTxTooltipData</obj_property>
+         </wvobject>
+         <wvobject type="group" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_IN_fu_1723/grp_snn_accel_Pipeline_IN_fu_1723_activity">
+            <obj_property name="label">grp_snn_accel_Pipeline_IN_fu_1723_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_snn_accel_Pipeline_IN_fu_1723_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_snn_accel_Pipeline_IN_fu_1723_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_IN_fu_1723/grp_snn_accel_Pipeline_IN_fu_1723_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_IN_fu_1723/grp_snn_accel_Pipeline_IN_fu_1723_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_IN_fu_1723/grp_snn_accel_Pipeline_IN_fu_1723_activity.dataflowTxTooltipData</obj_property>
+         </wvobject>
+         <wvobject type="group" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_REC_fu_1987/grp_snn_accel_Pipeline_REC_fu_1987_activity">
+            <obj_property name="label">grp_snn_accel_Pipeline_REC_fu_1987_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_snn_accel_Pipeline_REC_fu_1987_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_snn_accel_Pipeline_REC_fu_1987_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_REC_fu_1987/grp_snn_accel_Pipeline_REC_fu_1987_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_REC_fu_1987/grp_snn_accel_Pipeline_REC_fu_1987_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_REC_fu_1987/grp_snn_accel_Pipeline_REC_fu_1987_activity.dataflowTxTooltipData</obj_property>
+         </wvobject>
+         <wvobject type="group" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_LIST_fu_2250/grp_snn_accel_Pipeline_LIST_fu_2250_activity">
+            <obj_property name="label">grp_snn_accel_Pipeline_LIST_fu_2250_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_snn_accel_Pipeline_LIST_fu_2250_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_snn_accel_Pipeline_LIST_fu_2250_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_LIST_fu_2250/grp_snn_accel_Pipeline_LIST_fu_2250_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_LIST_fu_2250/grp_snn_accel_Pipeline_LIST_fu_2250_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_LIST_fu_2250/grp_snn_accel_Pipeline_LIST_fu_2250_activity.dataflowTxTooltipData</obj_property>
+         </wvobject>
+         <wvobject type="group" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_OUT_fu_2320/grp_snn_accel_Pipeline_OUT_fu_2320_activity">
+            <obj_property name="label">grp_snn_accel_Pipeline_OUT_fu_2320_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_snn_accel_Pipeline_OUT_fu_2320_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_snn_accel_Pipeline_OUT_fu_2320_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_OUT_fu_2320/grp_snn_accel_Pipeline_OUT_fu_2320_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_OUT_fu_2320/grp_snn_accel_Pipeline_OUT_fu_2320_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_OUT_fu_2320/grp_snn_accel_Pipeline_OUT_fu_2320_activity.dataflowTxTooltipData</obj_property>
+         </wvobject>
+      </wvobject>
+   </wvobject>
+   <wvobject type="protoinst" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel//AESL_inst_snn_accel_activity">
+      <obj_property name="ElementShortName">AESL_inst_snn_accel_activity</obj_property>
+      <obj_property name="ObjectShortName">AESL_inst_snn_accel_activity</obj_property>
+   </wvobject>
+   <wvobject type="group" fp_name="AESL_inst_snn_accel_group">
+      <obj_property name="label">AESL_inst_snn_accel</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject type="protoinst" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_UNPACK_fu_1693/grp_snn_accel_Pipeline_UNPACK_fu_1693_activity">
+         <obj_property name="ElementShortName">grp_snn_accel_Pipeline_UNPACK_fu_1693_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_snn_accel_Pipeline_UNPACK_fu_1693_activity</obj_property>
+      </wvobject>
+      <wvobject type="protoinst" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711/grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711_activity">
+         <obj_property name="ElementShortName">grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711_activity</obj_property>
+      </wvobject>
+      <wvobject type="protoinst" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_IN_fu_1723/grp_snn_accel_Pipeline_IN_fu_1723_activity">
+         <obj_property name="ElementShortName">grp_snn_accel_Pipeline_IN_fu_1723_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_snn_accel_Pipeline_IN_fu_1723_activity</obj_property>
+      </wvobject>
+      <wvobject type="protoinst" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_REC_fu_1987/grp_snn_accel_Pipeline_REC_fu_1987_activity">
+         <obj_property name="ElementShortName">grp_snn_accel_Pipeline_REC_fu_1987_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_snn_accel_Pipeline_REC_fu_1987_activity</obj_property>
+      </wvobject>
+      <wvobject type="protoinst" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_LIST_fu_2250/grp_snn_accel_Pipeline_LIST_fu_2250_activity">
+         <obj_property name="ElementShortName">grp_snn_accel_Pipeline_LIST_fu_2250_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_snn_accel_Pipeline_LIST_fu_2250_activity</obj_property>
+      </wvobject>
+      <wvobject type="protoinst" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_OUT_fu_2320/grp_snn_accel_Pipeline_OUT_fu_2320_activity">
+         <obj_property name="ElementShortName">grp_snn_accel_Pipeline_OUT_fu_2320_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_snn_accel_Pipeline_OUT_fu_2320_activity</obj_property>
+      </wvobject>
+      <wvobject type="group" fp_name="AESL_inst_snn_accel_Handshake_group">
+         <obj_property name="label">Block-level handshake</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/ap_start">
+            <obj_property name="ElementShortName">ap_start</obj_property>
+            <obj_property name="ObjectShortName">ap_start</obj_property>
+         </wvobject>
+         <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/ap_ready">
+            <obj_property name="ElementShortName">ap_ready</obj_property>
+            <obj_property name="ObjectShortName">ap_ready</obj_property>
+         </wvobject>
+         <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/ap_done">
+            <obj_property name="ElementShortName">ap_done</obj_property>
+            <obj_property name="ObjectShortName">ap_done</obj_property>
+         </wvobject>
+      </wvobject>
+      <wvobject type="group" fp_name="grp_snn_accel_Pipeline_UNPACK_fu_1693_group">
+         <obj_property name="label">grp_snn_accel_Pipeline_UNPACK_fu_1693</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject type="group" fp_name="grp_snn_accel_Pipeline_UNPACK_fu_1693_Handshake_group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_UNPACK_fu_1693/ap_start">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_UNPACK_fu_1693/ap_ready">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_UNPACK_fu_1693/ap_done">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject type="group" fp_name="grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711_group">
+         <obj_property name="label">grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject type="group" fp_name="grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711_Handshake_group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711/ap_start">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711/ap_ready">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_VITIS_LOOP_155_13_fu_1711/ap_done">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject type="group" fp_name="grp_snn_accel_Pipeline_IN_fu_1723_group">
+         <obj_property name="label">grp_snn_accel_Pipeline_IN_fu_1723</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject type="group" fp_name="grp_snn_accel_Pipeline_IN_fu_1723_Handshake_group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_IN_fu_1723/ap_start">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_IN_fu_1723/ap_ready">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_IN_fu_1723/ap_done">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject type="group" fp_name="grp_snn_accel_Pipeline_REC_fu_1987_group">
+         <obj_property name="label">grp_snn_accel_Pipeline_REC_fu_1987</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject type="group" fp_name="grp_snn_accel_Pipeline_REC_fu_1987_Handshake_group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_REC_fu_1987/ap_start">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_REC_fu_1987/ap_ready">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_REC_fu_1987/ap_done">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject type="group" fp_name="grp_snn_accel_Pipeline_LIST_fu_2250_group">
+         <obj_property name="label">grp_snn_accel_Pipeline_LIST_fu_2250</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject type="group" fp_name="grp_snn_accel_Pipeline_LIST_fu_2250_Handshake_group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_LIST_fu_2250/ap_start">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_LIST_fu_2250/ap_ready">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_LIST_fu_2250/ap_done">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject type="group" fp_name="grp_snn_accel_Pipeline_OUT_fu_2320_group">
+         <obj_property name="label">grp_snn_accel_Pipeline_OUT_fu_2320</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject type="group" fp_name="grp_snn_accel_Pipeline_OUT_fu_2320_Handshake_group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_OUT_fu_2320/ap_start">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_OUT_fu_2320/ap_ready">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/apatb_snn_accel_top/AESL_inst_snn_accel/grp_snn_accel_Pipeline_OUT_fu_2320/ap_done">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+   </wvobject>
+</wave_config>

@@ -1,0 +1,629 @@
+==============================================================
+Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2026.1 (64-bit)
+Tool Version Limit: 2026.06
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+==============================================================
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+WARNING: [HLS 200-2149] The 'flow_target' option is deprecated and will be removed in a future release. For 'vivado' value you may simply remove the option for equivalent behavior.
+WARNING: [HLS 200-484] The 'open_solution -flow_target' command is deprecated and will be removed in a future release.
+INFO: [HLS 200-1510] Running: set_part xc7z020clg400-1 
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-1510] Running: create_clock -period 10 -name default 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1510] Running: csim_design 
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [HLS 200-2191] C-Simulation will use clang-16 as the compiler
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-2161] Finished Command csim_design Elapsed time: 00:00:08; Allocated memory: 0.352 MB.
+INFO: [HLS 200-1510] Running: csynth_design 
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 3.518 seconds; current allocated memory: 164.676 MB.
+INFO: [HLS 200-2191] C-Synthesis will use clang-16 as the compiler
+INFO: [HLS 200-10] Analyzing design file '../cnn/cnn.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 14.013 seconds; current allocated memory: 167.695 MB.
+INFO: [HLS 200-1995] There were 1,058 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/cnn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_104_3' is marked as complete unroll implied by the pipeline pragma (../cnn/cnn.cpp:104:27)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_85_1' is marked as complete unroll implied by the pipeline pragma (../cnn/cnn.cpp:85:26)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_40_2' is marked as complete unroll implied by the pipeline pragma (../cnn/cnn.cpp:40:34)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_104_3' (../cnn/cnn.cpp:104:27) in function 'cnn_accel' completely with a factor of 32 (../cnn/cnn.cpp:55:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_97_2' (../cnn/cnn.cpp:97:22) in function 'cnn_accel' completely with a factor of 32 (../cnn/cnn.cpp:55:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_85_1' (../cnn/cnn.cpp:85:26) in function 'cnn_accel' completely with a factor of 12 (../cnn/cnn.cpp:55:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_31_1' (../cnn/cnn.cpp:31:26) in function 'conv<32, 32, 3, 2, 1, 64, 32>' completely with a factor of 32 (../cnn/cnn.cpp:25:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_40_2' (../cnn/cnn.cpp:40:34) in function 'conv<32, 32, 3, 2, 1, 64, 32>' completely with a factor of 32 (../cnn/cnn.cpp:25:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_46_3' (../cnn/cnn.cpp:46:26) in function 'conv<32, 32, 3, 2, 1, 64, 32>' completely with a factor of 32 (../cnn/cnn.cpp:25:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_31_1' (../cnn/cnn.cpp:31:26) in function 'conv<16, 32, 5, 2, 2, 128, 64>' completely with a factor of 32 (../cnn/cnn.cpp:25:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_40_2' (../cnn/cnn.cpp:40:34) in function 'conv<16, 32, 5, 2, 2, 128, 64>' completely with a factor of 32 (../cnn/cnn.cpp:25:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_46_3' (../cnn/cnn.cpp:46:26) in function 'conv<16, 32, 5, 2, 2, 128, 64>' completely with a factor of 32 (../cnn/cnn.cpp:25:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_31_1' (../cnn/cnn.cpp:31:26) in function 'conv<6, 16, 5, 2, 2, 256, 128>' completely with a factor of 16 (../cnn/cnn.cpp:25:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_40_2' (../cnn/cnn.cpp:40:34) in function 'conv<6, 16, 5, 2, 2, 256, 128>' completely with a factor of 16 (../cnn/cnn.cpp:25:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_46_3' (../cnn/cnn.cpp:46:26) in function 'conv<6, 16, 5, 2, 2, 256, 128>' completely with a factor of 16 (../cnn/cnn.cpp:25:0)
+INFO: [HLS 200-1995] There were 2,932 instructions in the design after the 'Unroll/Inline' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/cnn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,110 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/cnn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,088 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/cnn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,088 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/cnn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-248] Applying array_partition to '_ZZ9cnn_accelPKjjPiS1_E2a3': Complete partitioning on dimension 1. (../cnn/cnn.cpp:72:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZZ9cnn_accelPKjjPiS1_E2a2': Complete partitioning on dimension 1. (../cnn/cnn.cpp:71:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZZ9cnn_accelPKjjPiS1_E2a1': Complete partitioning on dimension 1. (../cnn/cnn.cpp:70:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZZ9cnn_accelPKjjPiS1_E2a0': Complete partitioning on dimension 1. (../cnn/cnn.cpp:69:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2': Complete partitioning on dimension 2. (C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:12:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1': Complete partitioning on dimension 2. (C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:9:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB0': Complete partitioning on dimension 2. (C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:6:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CW2': Complete partitioning on dimension 2. (C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:11:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CW1': Complete partitioning on dimension 2. (C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:8:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CW0': Complete partitioning on dimension 2. (C:/Users/aless/FPGAs/course_project/inference_build/hls/cnn/cnn_weights.h:5:0)
+INFO: [HLS 214-248] Applying array_partition to 'g': Complete partitioning on dimension 1. (../cnn/cnn.cpp:95:9)
+INFO: [HLS 200-1995] There were 10,188 instructions in the design after the 'Array/Struct' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/cnn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,240 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/cnn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,240 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/cnn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,240 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/cnn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,434 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/cnn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,434 instructions in the design after the 'Performance' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/cnn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,240 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/cnn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB0_0' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB0_1' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB0_2' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB0_3' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB0_4' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB0_5' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB0_6' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB0_7' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB0_8' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB0_9' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB0_10' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB0_11' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB0_12' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB0_13' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB0_14' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB0_15' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_0' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_1' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_2' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_3' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_4' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_5' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_6' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_7' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_8' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_9' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_10' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_11' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_12' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_13' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_14' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_15' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_16' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_17' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_18' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_19' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_20' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_21' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_22' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_23' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_24' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_25' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_26' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_27' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_28' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_29' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_30' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB1_31' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_0' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_1' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_2' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_3' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_4' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_5' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_6' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_7' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_8' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_9' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_10' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_11' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_12' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_13' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_14' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_15' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_16' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_17' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_18' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_19' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_20' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_21' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_22' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_23' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_24' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_25' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_26' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_27' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_28' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_29' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_30' due to array size.
+INFO: [HLS 214-421] Partitioning small array '_ZL3CB2_31' due to array size.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_9': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_8': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_7': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_6': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_5': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_4': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_31': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_30': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_3': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_29': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_28': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_27': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_26': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_25': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_24': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_23': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_22': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_21': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_20': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_2': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_19': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_18': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_17': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_16': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_15': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_14': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_13': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_12': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_11': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_10': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_1': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB2_0': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_9': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_8': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_7': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_6': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_5': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_4': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_31': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_30': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_3': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_29': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_28': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_27': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_26': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_25': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_24': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_23': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_22': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_21': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_20': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_2': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_19': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_18': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_17': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_16': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_15': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_14': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_13': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_12': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_11': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_10': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_1': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB1_0': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB0_9': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB0_8': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB0_7': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB0_6': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB0_5': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB0_4': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB0_3': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB0_2': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB0_15': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB0_14': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB0_13': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB0_12': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB0_11': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB0_10': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB0_1': Complete partitioning on dimension 1.
+INFO: [HLS 214-248] Applying array_partition to '_ZL3CB0_0': Complete partitioning on dimension 1.
+INFO: [HLS 200-1995] There were 2,320 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/cnn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,080 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/cnn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,088 instructions in the design after the 'HW Transforms' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/cnn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,134 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (C:/Users/aless/FPGAs/course_project/inference_build/hls/build/cnn_prj/sol/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 2 seconds. CPU system time: 0 seconds. Elapsed time: 19.39 seconds; current allocated memory: 174.453 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.006 seconds; current allocated memory: 174.453 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.277 seconds; current allocated memory: 182.336 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.203 seconds; current allocated memory: 185.949 MB.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (../cnn/cnn.cpp:37:1) to (../cnn/cnn.cpp:36:5) in function 'conv<6, 16, 5, 2, 2, 256, 128>'... converting 3 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (../cnn/cnn.cpp:37:1) to (../cnn/cnn.cpp:36:5) in function 'conv<32, 32, 3, 2, 1, 64, 32>'... converting 3 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (../cnn/cnn.cpp:37:1) to (../cnn/cnn.cpp:36:5) in function 'conv<16, 32, 5, 2, 2, 128, 64>'... converting 3 basic blocks.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.762 seconds; current allocated memory: 211.121 MB.
+INFO: [HLS 200-2061] Successfully converted nested loops 'CI'(../cnn/cnn.cpp:35:5) and 'KK'(../cnn/cnn.cpp:36:5) in function 'conv<6, 16, 5, 2, 2, 256, 128>' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'T'(../cnn/cnn.cpp:28:4) and 'CI'(../cnn/cnn.cpp:35:5) in function 'conv<6, 16, 5, 2, 2, 256, 128>' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'CI'(../cnn/cnn.cpp:35:5) and 'KK'(../cnn/cnn.cpp:36:5) in function 'conv<32, 32, 3, 2, 1, 64, 32>' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'T'(../cnn/cnn.cpp:28:4) and 'CI'(../cnn/cnn.cpp:35:5) in function 'conv<32, 32, 3, 2, 1, 64, 32>' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'CI'(../cnn/cnn.cpp:35:5) and 'KK'(../cnn/cnn.cpp:36:5) in function 'conv<16, 32, 5, 2, 2, 128, 64>' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'T'(../cnn/cnn.cpp:28:4) and 'CI'(../cnn/cnn.cpp:35:5) in function 'conv<16, 32, 5, 2, 2, 128, 64>' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'FC'(../cnn/cnn.cpp:112:5) and 'VITIS_LOOP_114_4'(../cnn/cnn.cpp:114:27) in function 'cnn_accel' into perfectly nested loops.
+INFO: [HLS 200-2259] Flattening a loop nest with inner loop 'KK' (../cnn/cnn.cpp:36:5) and outer loop 'CI' (../cnn/cnn.cpp:35:5) in function 'conv<6, 16, 5, 2, 2, 256, 128>' successfully.
+INFO: [HLS 200-2259] Flattening a loop nest with inner loop 'CI_KK'  and outer loop 'T' (../cnn/cnn.cpp:28:4) in function 'conv<6, 16, 5, 2, 2, 256, 128>' successfully.
+INFO: [HLS 200-2259] Flattening a loop nest with inner loop 'KK' (../cnn/cnn.cpp:36:5) and outer loop 'CI' (../cnn/cnn.cpp:35:5) in function 'conv<32, 32, 3, 2, 1, 64, 32>' successfully.
+INFO: [HLS 200-2259] Flattening a loop nest with inner loop 'CI_KK'  and outer loop 'T' (../cnn/cnn.cpp:28:4) in function 'conv<32, 32, 3, 2, 1, 64, 32>' successfully.
+INFO: [HLS 200-2259] Flattening a loop nest with inner loop 'KK' (../cnn/cnn.cpp:36:5) and outer loop 'CI' (../cnn/cnn.cpp:35:5) in function 'conv<16, 32, 5, 2, 2, 128, 64>' successfully.
+INFO: [HLS 200-2259] Flattening a loop nest with inner loop 'CI_KK'  and outer loop 'T' (../cnn/cnn.cpp:28:4) in function 'conv<16, 32, 5, 2, 2, 128, 64>' successfully.
+INFO: [HLS 200-2259] Flattening a loop nest with inner loop 'VITIS_LOOP_114_4' (../cnn/cnn.cpp:114:27) and outer loop 'FC' (../cnn/cnn.cpp:112:5) in function 'cnn_accel' successfully.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.579 seconds; current allocated memory: 277.293 MB.
+INFO: [HLS 200-2255] Checking Wire Delay Status: Wire Delay Mode is ON
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'cnn_accel' ...
+WARNING: [SYN 201-103] Legalizing function name 'conv<6, 16, 5, 2, 2, 256, 128>_Pipeline_T_CI_KK' to 'conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK'.
+WARNING: [SYN 201-103] Legalizing function name 'conv<6, 16, 5, 2, 2, 256, 128>' to 'conv_6_16_5_2_2_256_128_s'.
+WARNING: [SYN 201-103] Legalizing function name 'conv<16, 32, 5, 2, 2, 128, 64>' to 'conv_16_32_5_2_2_128_64_s'.
+WARNING: [SYN 201-103] Legalizing function name 'conv<32, 32, 3, 2, 1, 64, 32>' to 'conv_32_32_3_2_1_64_32_s'.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'cnn_accel_Pipeline_UNPACK' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'UNPACK'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 3, Final II = 3, Depth = 4, loop 'UNPACK'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.329 seconds; current allocated memory: 282.332 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.679 seconds; current allocated memory: 283.434 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_15) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_14) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_13) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_12) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_11) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_10) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_9) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_8) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_7) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_6) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_5) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_4) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_3) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_2) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_1) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'T_CI_KK'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 9, loop 'T_CI_KK'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.289 seconds; current allocated memory: 288.559 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.174 seconds; current allocated memory: 288.812 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_6_16_5_2_2_256_128_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.143 seconds; current allocated memory: 288.863 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.043 seconds; current allocated memory: 288.992 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_16_32_5_2_2_128_64_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_76) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_75) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_74) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_73) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_72) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_71) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_70) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_69) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_68) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_67) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_66) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_65) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_64) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_63) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_62) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_61) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_60) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_59) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_58) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_57) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_56) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_55) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_54) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_53) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_52) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_51) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_50) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_49) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_48) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_47) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_46) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'T_CI_KK'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 8, loop 'T_CI_KK'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.796 seconds; current allocated memory: 297.383 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.594 seconds; current allocated memory: 297.582 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_32_32_3_2_1_64_32_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_45) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_44) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_43) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_42) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_41) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_40) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_39) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_38) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_37) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_36) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_35) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_34) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_33) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_32) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_31) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_30) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_29) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_28) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_27) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_26) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_25) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_24) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_23) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_22) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_21) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_20) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_19) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_18) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_17) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42_16) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'T_CI_KK'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 9, loop 'T_CI_KK'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.756 seconds; current allocated memory: 306.926 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.389 seconds; current allocated memory: 307.035 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'cnn_accel_Pipeline_GAP' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'GAP'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'GAP'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.399 seconds; current allocated memory: 307.477 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.13 seconds; current allocated memory: 308.062 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'cnn_accel_Pipeline_FC_VITIS_LOOP_114_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=acc_2) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'FC_VITIS_LOOP_114_4'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 8, loop 'FC_VITIS_LOOP_114_4'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.165 seconds; current allocated memory: 308.547 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.067 seconds; current allocated memory: 308.914 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'cnn_accel' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.093 seconds; current allocated memory: 309.027 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.074 seconds; current allocated memory: 309.938 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'cnn_accel_Pipeline_UNPACK' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'cnn_accel_Pipeline_UNPACK' pipeline 'UNPACK' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'cnn_accel_Pipeline_UNPACK'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.165 seconds; current allocated memory: 311.887 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK' pipeline 'T_CI_KK' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_8s_8s_32s_32_4_1': 16 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_13_3_8_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK'.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK_p_ZL3CW0_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK_p_ZL3CW0_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK_p_ZL3CW0_2_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK_p_ZL3CW0_3_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK_p_ZL3CW0_4_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK_p_ZL3CW0_5_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK_p_ZL3CW0_6_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK_p_ZL3CW0_7_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK_p_ZL3CW0_8_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK_p_ZL3CW0_9_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK_p_ZL3CW0_10_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK_p_ZL3CW0_11_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK_p_ZL3CW0_12_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK_p_ZL3CW0_13_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK_p_ZL3CW0_14_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_6_16_5_2_2_256_128_Pipeline_T_CI_KK_p_ZL3CW0_15_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.547 seconds; current allocated memory: 319.348 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_6_16_5_2_2_256_128_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_10_1_1': 6 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_11_1_1': 4 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_12_1_1': 4 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_9_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_6_16_5_2_2_256_128_s'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.213 seconds; current allocated memory: 330.215 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_16_32_5_2_2_128_64_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv_16_32_5_2_2_128_64_s' pipeline 'T_CI_KK' pipeline type 'loop pipeline'
+WARNING: [RTGEN 206-101] RTL name 'sparsemux_7_2_9_1_1' is changed to 'sparsemux_7_2_9_1_1_x' due to conflict.
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_7ns_6s_32s_32_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_7s_7ns_32s_32_4_1': 30 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_8s_7ns_32s_32_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_33_4_7_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_3_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_5_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_6_1_1': 5 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_7_1_1': 8 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_8_1_1': 8 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_9_1_1_x': 9 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_16_32_5_2_2_128_64_s'.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_2_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_3_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_4_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_5_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_6_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_7_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_8_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_9_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_10_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_11_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_12_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_13_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_14_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_15_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_16_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_17_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_18_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_19_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_20_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_21_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_22_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_23_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_24_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_25_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_26_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_27_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_28_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_29_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_30_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_16_32_5_2_2_128_64_s_p_ZL3CW1_31_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 2.28 seconds; current allocated memory: 339.160 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_32_32_3_2_1_64_32_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv_32_32_3_2_1_64_32_s' pipeline 'T_CI_KK' pipeline type 'loop pipeline'
+WARNING: [RTGEN 206-101] RTL name 'sparsemux_7_2_5_1_1' is changed to 'sparsemux_7_2_5_1_1_x' due to conflict.
+WARNING: [RTGEN 206-101] RTL name 'sparsemux_7_2_6_1_1' is changed to 'sparsemux_7_2_6_1_1_x' due to conflict.
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_7s_7ns_32s_32_4_1': 23 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_8s_7ns_32s_32_4_1': 8 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_65_5_7_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_5_1_1': 3 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_5_1_1_x': 4 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_6_1_1': 6 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_6_1_1_x': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_7_1_1': 7 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_8_1_1': 9 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_32_32_3_2_1_64_32_s'.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_2_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_3_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_4_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_5_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_6_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_7_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_8_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_10_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_11_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_12_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_13_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_14_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_15_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_16_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_17_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_18_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_19_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_20_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_21_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_22_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_23_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_24_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_25_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_26_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_27_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_28_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_29_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_30_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_conv_32_32_3_2_1_64_32_s_p_ZL3CW2_31_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 2 seconds. CPU system time: 2 seconds. Elapsed time: 4.041 seconds; current allocated memory: 363.527 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'cnn_accel_Pipeline_GAP' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'cnn_accel_Pipeline_GAP' pipeline 'GAP' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'cnn_accel_Pipeline_GAP'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 2.368 seconds; current allocated memory: 385.062 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'cnn_accel_Pipeline_FC_VITIS_LOOP_114_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'cnn_accel_Pipeline_FC_VITIS_LOOP_114_4' pipeline 'FC_VITIS_LOOP_114_4' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_8ns_8s_32s_32_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_65_5_13_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'cnn_accel_Pipeline_FC_VITIS_LOOP_114_4'.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_cnn_accel_Pipeline_FC_VITIS_LOOP_114_4_CFB_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'cnn_accel_cnn_accel_Pipeline_FC_VITIS_LOOP_114_4_CFW_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 0.771 seconds; current allocated memory: 391.703 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'cnn_accel' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'cnn_accel/x' to 's_axilite & ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'cnn_accel/wsel' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'cnn_accel/logits' to 's_axilite & ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'cnn_accel/cls' to 's_axilite & ap_vld'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'cnn_accel' to 's_axilite & ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Bundling port 'wsel', 'logits', 'cls', 'x' and 'return' to AXI-Lite port ctrl.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'cnn_accel'.
+INFO: [RTMG 210-278] Implementing memory 'cnn_accel_cnn_accel_unsigned_int_const_unsigned_int_int_int_a0_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'cnn_accel_cnn_accel_unsigned_int_const_unsigned_int_int_int_a1_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'cnn_accel_cnn_accel_unsigned_int_const_unsigned_int_int_int_a2_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'cnn_accel_cnn_accel_unsigned_int_const_unsigned_int_int_int_a3_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'cnn_accel_cnn_accel_unsigned_int_const_unsigned_int_int_int_a3_32_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.54 seconds; current allocated memory: 395.633 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 4.875 seconds; current allocated memory: 406.863 MB.
+INFO: [HLS 200-2225] Wrote inferred directives to file C:/Users/aless/FPGAs/course_project/inference_build/hls/build/cnn_prj/sol/syn/inferred_directives.ini
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 1 seconds. CPU system time: 2 seconds. Elapsed time: 3.234 seconds; current allocated memory: 425.539 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for cnn_accel.
+INFO: [VLOG 209-307] Generating Verilog RTL for cnn_accel.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 139.41 MHz
+INFO: [HLS 200-2161] Finished Command csynth_design Elapsed time: 00:01:08; Allocated memory: 261.289 MB.
+INFO: [HLS 200-1510] Running: export_design -format ip_catalog -vendor sdu.dk -library gesture -version 1.0 -ipname cnn_accel 
+INFO: [IMPL 213-8] Exporting RTL as a Vivado IP.
+INFO: [HLS 200-802] Generated output file cnn_prj/sol/impl/export.zip
+INFO: [HLS 200-2161] Finished Command export_design Elapsed time: 00:00:22; Allocated memory: 4.379 MB.

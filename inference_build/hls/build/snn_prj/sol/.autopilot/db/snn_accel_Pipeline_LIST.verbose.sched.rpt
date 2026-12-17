@@ -1,0 +1,215 @@
+
+
+================================================================
+== Vitis HLS Report for 'snn_accel_Pipeline_LIST'
+================================================================
+* Date:           Thu Dec 17 12:57:18 2026
+
+* Version:        2026.1 (Build 6493734 on Jun 16 2026)
+* Project:        snn_prj
+* Solution:       sol (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  5.458 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+-------------------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval |      Pipeline     |
+    |   min   |   max   |    min   |    max   | min | max |        Type       |
+    +---------+---------+----------+----------+-----+-----+-------------------+
+    |       66|       66|  0.660 us|  0.660 us|    0|    0|  loop pipeline stp|
+    +---------+---------+----------+----------+-----+-----+-------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +----------+---------+---------+----------+-----------+-----------+------+----------+
+        |          |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        | Loop Name|   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +----------+---------+---------+----------+-----------+-----------+------+----------+
+        |- LIST    |       64|       64|         1|          1|          1|    64|       yes|
+        +----------+---------+---------+----------+-----------+-----------+------+----------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 2
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
++ Individual pipeline summary: 
+  * Pipeline-0: initiation interval (II) = 1, depth = 2
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 2
+* Pipeline : 1
+  Pipeline-0 : II = 1, D = 2, States = { 1 2 }
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 1.58>
+ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%h = alloca i32 1" [../snn/snn.cpp:127]   --->   Operation 4 'alloca' 'h' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%ns = alloca i32 1" [../snn/snn.cpp:126]   --->   Operation 5 'alloca' 'ns' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%icmp469_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp469"   --->   Operation 6 'read' 'icmp469_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%icmp466_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp466"   --->   Operation 7 'read' 'icmp466_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%icmp463_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp463"   --->   Operation 8 'read' 'icmp463_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%icmp460_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp460"   --->   Operation 9 'read' 'icmp460_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%icmp457_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp457"   --->   Operation 10 'read' 'icmp457_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%icmp454_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp454"   --->   Operation 11 'read' 'icmp454_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%icmp451_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp451"   --->   Operation 12 'read' 'icmp451_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%icmp448_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp448"   --->   Operation 13 'read' 'icmp448_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%icmp445_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp445"   --->   Operation 14 'read' 'icmp445_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%icmp442_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp442"   --->   Operation 15 'read' 'icmp442_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%icmp439_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp439"   --->   Operation 16 'read' 'icmp439_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%icmp436_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp436"   --->   Operation 17 'read' 'icmp436_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%icmp433_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp433"   --->   Operation 18 'read' 'icmp433_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%icmp430_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp430"   --->   Operation 19 'read' 'icmp430_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%icmp427_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp427"   --->   Operation 20 'read' 'icmp427_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%icmp424_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp424"   --->   Operation 21 'read' 'icmp424_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%icmp421_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp421"   --->   Operation 22 'read' 'icmp421_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%icmp418_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp418"   --->   Operation 23 'read' 'icmp418_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%icmp415_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp415"   --->   Operation 24 'read' 'icmp415_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 25 [1/1] (0.00ns)   --->   "%icmp412_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp412"   --->   Operation 25 'read' 'icmp412_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%icmp409_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp409"   --->   Operation 26 'read' 'icmp409_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%icmp406_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp406"   --->   Operation 27 'read' 'icmp406_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%icmp403_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp403"   --->   Operation 28 'read' 'icmp403_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%icmp400_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp400"   --->   Operation 29 'read' 'icmp400_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%icmp397_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp397"   --->   Operation 30 'read' 'icmp397_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%icmp394_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp394"   --->   Operation 31 'read' 'icmp394_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%icmp391_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp391"   --->   Operation 32 'read' 'icmp391_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%icmp388_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp388"   --->   Operation 33 'read' 'icmp388_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%icmp385_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp385"   --->   Operation 34 'read' 'icmp385_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%icmp382_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp382"   --->   Operation 35 'read' 'icmp382_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%icmp379_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp379"   --->   Operation 36 'read' 'icmp379_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 37 [1/1] (0.00ns)   --->   "%icmp376_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp376"   --->   Operation 37 'read' 'icmp376_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 38 [1/1] (0.00ns)   --->   "%icmp373_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp373"   --->   Operation 38 'read' 'icmp373_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%icmp370_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp370"   --->   Operation 39 'read' 'icmp370_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 40 [1/1] (0.00ns)   --->   "%icmp367_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp367"   --->   Operation 40 'read' 'icmp367_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 41 [1/1] (0.00ns)   --->   "%icmp364_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp364"   --->   Operation 41 'read' 'icmp364_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 42 [1/1] (0.00ns)   --->   "%icmp361_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp361"   --->   Operation 42 'read' 'icmp361_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 43 [1/1] (0.00ns)   --->   "%icmp358_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp358"   --->   Operation 43 'read' 'icmp358_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 44 [1/1] (0.00ns)   --->   "%icmp355_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp355"   --->   Operation 44 'read' 'icmp355_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 45 [1/1] (0.00ns)   --->   "%icmp352_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp352"   --->   Operation 45 'read' 'icmp352_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 46 [1/1] (0.00ns)   --->   "%icmp349_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp349"   --->   Operation 46 'read' 'icmp349_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 47 [1/1] (0.00ns)   --->   "%icmp346_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp346"   --->   Operation 47 'read' 'icmp346_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 48 [1/1] (0.00ns)   --->   "%icmp343_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp343"   --->   Operation 48 'read' 'icmp343_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 49 [1/1] (0.00ns)   --->   "%icmp340_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp340"   --->   Operation 49 'read' 'icmp340_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 50 [1/1] (0.00ns)   --->   "%icmp337_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp337"   --->   Operation 50 'read' 'icmp337_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 51 [1/1] (0.00ns)   --->   "%icmp334_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp334"   --->   Operation 51 'read' 'icmp334_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 52 [1/1] (0.00ns)   --->   "%icmp331_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp331"   --->   Operation 52 'read' 'icmp331_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 53 [1/1] (0.00ns)   --->   "%icmp328_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp328"   --->   Operation 53 'read' 'icmp328_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 54 [1/1] (0.00ns)   --->   "%icmp325_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp325"   --->   Operation 54 'read' 'icmp325_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 55 [1/1] (0.00ns)   --->   "%icmp322_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp322"   --->   Operation 55 'read' 'icmp322_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 56 [1/1] (0.00ns)   --->   "%icmp319_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp319"   --->   Operation 56 'read' 'icmp319_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 57 [1/1] (0.00ns)   --->   "%icmp316_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp316"   --->   Operation 57 'read' 'icmp316_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 58 [1/1] (0.00ns)   --->   "%icmp313_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp313"   --->   Operation 58 'read' 'icmp313_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 59 [1/1] (0.00ns)   --->   "%icmp310_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp310"   --->   Operation 59 'read' 'icmp310_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 60 [1/1] (0.00ns)   --->   "%icmp307_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp307"   --->   Operation 60 'read' 'icmp307_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 61 [1/1] (0.00ns)   --->   "%icmp304_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp304"   --->   Operation 61 'read' 'icmp304_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 62 [1/1] (0.00ns)   --->   "%icmp301_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp301"   --->   Operation 62 'read' 'icmp301_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 63 [1/1] (0.00ns)   --->   "%icmp298_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp298"   --->   Operation 63 'read' 'icmp298_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 64 [1/1] (0.00ns)   --->   "%icmp295_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp295"   --->   Operation 64 'read' 'icmp295_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 65 [1/1] (0.00ns)   --->   "%icmp292_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp292"   --->   Operation 65 'read' 'icmp292_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 66 [1/1] (0.00ns)   --->   "%icmp289_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp289"   --->   Operation 66 'read' 'icmp289_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 67 [1/1] (0.00ns)   --->   "%icmp286_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp286"   --->   Operation 67 'read' 'icmp286_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 68 [1/1] (0.00ns)   --->   "%icmp283_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp283"   --->   Operation 68 'read' 'icmp283_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 69 [1/1] (0.00ns)   --->   "%icmp280_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %icmp280"   --->   Operation 69 'read' 'icmp280_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 70 [1/1] (1.58ns)   --->   "%store_ln126 = store i32 0, i32 %ns" [../snn/snn.cpp:126]   --->   Operation 70 'store' 'store_ln126' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 71 [1/1] (1.58ns)   --->   "%store_ln127 = store i7 0, i7 %h" [../snn/snn.cpp:127]   --->   Operation 71 'store' 'store_ln127' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 72 [1/1] (0.00ns)   --->   "%br_ln0 = br void %for.body195"   --->   Operation 72 'br' 'br_ln0' <Predicate = true> <Delay = 0.00>
+
+State 2 <SV = 1> <Delay = 5.45>
+ST_2 : Operation 73 [1/1] (0.00ns)   --->   "%h_1 = load i7 %h" [../snn/snn.cpp:127]   --->   Operation 73 'load' 'h_1' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 74 [1/1] (1.87ns)   --->   "%icmp_ln127 = icmp_eq  i7 %h_1, i7 64" [../snn/snn.cpp:127]   --->   Operation 74 'icmp' 'icmp_ln127' <Predicate = true> <Delay = 1.87> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.87> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 75 [1/1] (1.87ns)   --->   "%h_2 = add i7 %h_1, i7 1" [../snn/snn.cpp:127]   --->   Operation 75 'add' 'h_2' <Predicate = true> <Delay = 1.87> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.87> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 76 [1/1] (0.00ns)   --->   "%br_ln127 = br i1 %icmp_ln127, void %for.body195.split, void %VITIS_LOOP_133_10.exitStub" [../snn/snn.cpp:127]   --->   Operation 76 'br' 'br_ln127' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 77 [1/1] (0.00ns)   --->   "%trunc_ln127 = trunc i7 %h_1" [../snn/snn.cpp:127]   --->   Operation 77 'trunc' 'trunc_ln127' <Predicate = (!icmp_ln127)> <Delay = 0.00>
+ST_2 : Operation 78 [1/1] (0.00ns)   --->   "%specpipeline_ln128 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, i32 4294967295, void @empty_10" [../snn/snn.cpp:128]   --->   Operation 78 'specpipeline' 'specpipeline_ln128' <Predicate = (!icmp_ln127)> <Delay = 0.00>
+ST_2 : Operation 79 [1/1] (0.00ns)   --->   "%speclooptripcount_ln126 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 64, i64 64, i64 64" [../snn/snn.cpp:126]   --->   Operation 79 'speclooptripcount' 'speclooptripcount_ln126' <Predicate = (!icmp_ln127)> <Delay = 0.00>
+ST_2 : Operation 80 [1/1] (0.00ns)   --->   "%specloopname_ln127 = specloopname void @_ssdm_op_SpecLoopName, void @empty_2" [../snn/snn.cpp:127]   --->   Operation 80 'specloopname' 'specloopname_ln127' <Predicate = (!icmp_ln127)> <Delay = 0.00>
+ST_2 : Operation 81 [1/1] (3.13ns)   --->   "%tmp_8 = sparsemux i1 @_ssdm_op_SparseMux.ap_auto.64i1.i1.i6, i6 0, i1 %icmp280_read, i6 1, i1 %icmp283_read, i6 2, i1 %icmp286_read, i6 3, i1 %icmp289_read, i6 4, i1 %icmp292_read, i6 5, i1 %icmp295_read, i6 6, i1 %icmp298_read, i6 7, i1 %icmp301_read, i6 8, i1 %icmp304_read, i6 9, i1 %icmp307_read, i6 10, i1 %icmp310_read, i6 11, i1 %icmp313_read, i6 12, i1 %icmp316_read, i6 13, i1 %icmp319_read, i6 14, i1 %icmp322_read, i6 15, i1 %icmp325_read, i6 16, i1 %icmp328_read, i6 17, i1 %icmp331_read, i6 18, i1 %icmp334_read, i6 19, i1 %icmp337_read, i6 20, i1 %icmp340_read, i6 21, i1 %icmp343_read, i6 22, i1 %icmp346_read, i6 23, i1 %icmp349_read, i6 24, i1 %icmp352_read, i6 25, i1 %icmp355_read, i6 26, i1 %icmp358_read, i6 27, i1 %icmp361_read, i6 28, i1 %icmp364_read, i6 29, i1 %icmp367_read, i6 30, i1 %icmp370_read, i6 31, i1 %icmp373_read, i6 32, i1 %icmp376_read, i6 33, i1 %icmp379_read, i6 34, i1 %icmp382_read, i6 35, i1 %icmp385_read, i6 36, i1 %icmp388_read, i6 37, i1 %icmp391_read, i6 38, i1 %icmp394_read, i6 39, i1 %icmp397_read, i6 40, i1 %icmp400_read, i6 41, i1 %icmp403_read, i6 42, i1 %icmp406_read, i6 43, i1 %icmp409_read, i6 44, i1 %icmp412_read, i6 45, i1 %icmp415_read, i6 46, i1 %icmp418_read, i6 47, i1 %icmp421_read, i6 48, i1 %icmp424_read, i6 49, i1 %icmp427_read, i6 50, i1 %icmp430_read, i6 51, i1 %icmp433_read, i6 52, i1 %icmp436_read, i6 53, i1 %icmp439_read, i6 54, i1 %icmp442_read, i6 55, i1 %icmp445_read, i6 56, i1 %icmp448_read, i6 57, i1 %icmp451_read, i6 58, i1 %icmp454_read, i6 59, i1 %icmp457_read, i6 60, i1 %icmp460_read, i6 61, i1 %icmp463_read, i6 62, i1 %icmp466_read, i6 63, i1 %icmp469_read, i1 0, i6 %trunc_ln127" [../snn/snn.cpp:129]   --->   Operation 81 'sparsemux' 'tmp_8' <Predicate = (!icmp_ln127)> <Delay = 3.13> <CoreInst = "BinarySparseMux_DontCare">   --->   Core 137 'BinarySparseMux_DontCare' <Latency = 0> <II = 1> <Delay = 3.13> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 82 [1/1] (0.00ns)   --->   "%br_ln129 = br i1 %tmp_8, void %for.inc204, void %if.then198" [../snn/snn.cpp:129]   --->   Operation 82 'br' 'br_ln129' <Predicate = (!icmp_ln127)> <Delay = 0.00>
+ST_2 : Operation 83 [1/1] (0.00ns)   --->   "%ns_load = load i32 %ns" [../snn/snn.cpp:129]   --->   Operation 83 'load' 'ns_load' <Predicate = (!icmp_ln127 & tmp_8)> <Delay = 0.00>
+ST_2 : Operation 84 [1/1] (2.55ns)   --->   "%ns_1 = add i32 %ns_load, i32 1" [../snn/snn.cpp:129]   --->   Operation 84 'add' 'ns_1' <Predicate = (!icmp_ln127 & tmp_8)> <Delay = 2.55> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 85 [1/1] (0.00ns)   --->   "%zext_ln129 = zext i32 %ns_load" [../snn/snn.cpp:129]   --->   Operation 85 'zext' 'zext_ln129' <Predicate = (!icmp_ln127 & tmp_8)> <Delay = 0.00>
+ST_2 : Operation 86 [1/1] (0.00ns)   --->   "%cur_addr = getelementptr i6 %cur, i64 0, i64 %zext_ln129" [../snn/snn.cpp:129]   --->   Operation 86 'getelementptr' 'cur_addr' <Predicate = (!icmp_ln127 & tmp_8)> <Delay = 0.00>
+ST_2 : Operation 87 [1/1] ( I:2.32ns O:2.32ns )   --->   "%store_ln129 = store i6 %trunc_ln127, i6 %cur_addr" [../snn/snn.cpp:129]   --->   Operation 87 'store' 'store_ln129' <Predicate = (!icmp_ln127 & tmp_8)> <Delay = 2.32> <CoreInst = "RAM">   --->   Core 81 'RAM' <Latency = 1> <II = 1> <Delay = 2.32> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 6> <Depth = 64> <RAM>
+ST_2 : Operation 88 [1/1] (1.58ns)   --->   "%store_ln126 = store i32 %ns_1, i32 %ns" [../snn/snn.cpp:126]   --->   Operation 88 'store' 'store_ln126' <Predicate = (!icmp_ln127 & tmp_8)> <Delay = 1.58>
+ST_2 : Operation 89 [1/1] (0.00ns)   --->   "%br_ln129 = br void %for.inc204" [../snn/snn.cpp:129]   --->   Operation 89 'br' 'br_ln129' <Predicate = (!icmp_ln127 & tmp_8)> <Delay = 0.00>
+ST_2 : Operation 90 [1/1] (1.58ns)   --->   "%store_ln127 = store i7 %h_2, i7 %h" [../snn/snn.cpp:127]   --->   Operation 90 'store' 'store_ln127' <Predicate = (!icmp_ln127)> <Delay = 1.58>
+ST_2 : Operation 91 [1/1] (0.00ns)   --->   "%br_ln127 = br void %for.body195" [../snn/snn.cpp:127]   --->   Operation 91 'br' 'br_ln127' <Predicate = (!icmp_ln127)> <Delay = 0.00>
+ST_2 : Operation 92 [1/1] (0.00ns)   --->   "%ns_load_1 = load i32 %ns"   --->   Operation 92 'load' 'ns_load_1' <Predicate = (icmp_ln127)> <Delay = 0.00>
+ST_2 : Operation 93 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i32P0A, i32 %ns_out, i32 %ns_load_1"   --->   Operation 93 'write' 'write_ln0' <Predicate = (icmp_ln127)> <Delay = 0.00>
+ST_2 : Operation 94 [1/1] (1.58ns)   --->   "%ret_ln0 = ret"   --->   Operation 94 'ret' 'ret_ln0' <Predicate = (icmp_ln127)> <Delay = 1.58>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 10.000ns, clock uncertainty: 2.700ns.
+
+ <State 1>: 1.588ns
+The critical path consists of the following:
+	'alloca' operation 32 bit ('ns', ../snn/snn.cpp:126) [68]  (0.000 ns)
+	'store' operation ('store_ln126', ../snn/snn.cpp:126) of constant 0 32 bit on local variable 'ns', ../snn/snn.cpp:126 [133]  (1.588 ns)
+
+ <State 2>: 5.458ns
+The critical path consists of the following:
+	'load' operation 7 bit ('h', ../snn/snn.cpp:127) on local variable 'h', ../snn/snn.cpp:127 [137]  (0.000 ns)
+	'sparsemux' operation 1 bit ('tmp_8', ../snn/snn.cpp:129) [146]  (3.136 ns)
+	'store' operation ('store_ln129', ../snn/snn.cpp:129) of variable 'trunc_ln127', ../snn/snn.cpp:127 6 bit on array 'cur' [153]  (2.322 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A
