@@ -1,0 +1,1 @@
+"tb_fir_replay" -s "tb_fir_replay" -debug "off" 

@@ -1,0 +1,10 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/aless/FPGAs/course_project/recording_build/record.srcs/sources_1/imports/course project sources/iir_output/iir_coeffs_pkg.vhd" into library work
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/aless/FPGAs/course_project/recording_build/record.srcs/sources_1/imports/course project sources/wip-w-both-filters/iir_filter.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'iir_filter'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/aless/FPGAs/course_project/recording_build/record.srcs/sources_1/imports/course project sources/karlis/fir_coeffs_pkg.vhd" into library work
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/aless/FPGAs/course_project/recording_build/record.srcs/sources_1/imports/course project sources/karlis/fir_filter.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'fir_filter'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/aless/FPGAs/course_project/recording_build/filter_report/sim/tb_filter_replay.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'tb_filter_replay'
+INFO: [VRFC 10-3107] analyzing entity 'tb_iir_replay'
+INFO: [VRFC 10-3107] analyzing entity 'tb_fir_replay'

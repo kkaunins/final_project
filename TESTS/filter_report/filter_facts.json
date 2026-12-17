@@ -1,0 +1,257 @@
+{
+  "fs_measured_Hz": 102.459,
+  "fs_nominal_odr_Hz": 104.0,
+  "recordings_used": 28,
+  "test_recordings_not_opened": 14,
+  "classes_in_used_recordings": [
+    "circle",
+    "idle",
+    "square",
+    "stroke",
+    "triangle"
+  ],
+  "FIR": {
+    "gain_dB_at_Hz": {
+      "1": -0.01,
+      "2": -0.02,
+      "5": -0.22,
+      "8": -0.85,
+      "10": -1.7,
+      "12": -3.01,
+      "15": -6.09,
+      "20": -15.33,
+      "25": -34.25,
+      "30": -54.43,
+      "40": -83.07,
+      "50": -57.31
+    },
+    "f_-3dB_Hz": 12.0,
+    "passband_0_8Hz_max_dev_dB": 0.85,
+    "stopband_25Hz_to_nyq_min_atten_dB": 34.3,
+    "dc_gain": 1.0,
+    "group_delay_samples_0.5_8Hz": [
+      7.0,
+      7.0
+    ],
+    "group_delay_ms_mean_0.5_8Hz": 68.3,
+    "type": "linear-phase low-pass, Hamming window (scipy firwin), half-power at 12 Hz",
+    "taps": 15,
+    "order": 14,
+    "symmetric": true,
+    "coef_format": "signed 18 bit, Q2.16",
+    "coefficients_int": [
+      35,
+      -302,
+      -1044,
+      -1156,
+      1669,
+      8278,
+      15750,
+      19076,
+      15750,
+      8278,
+      1669,
+      -1156,
+      -1044,
+      -302,
+      35
+    ],
+    "coefficients_float": [
+      0.000534,
+      -0.004608,
+      -0.01593,
+      -0.017639,
+      0.025467,
+      0.126312,
+      0.240326,
+      0.291077,
+      0.240326,
+      0.126312,
+      0.025467,
+      -0.017639,
+      -0.01593,
+      -0.004608,
+      0.000534
+    ],
+    "sum_coefficients_int": 65536,
+    "sum_abs_coefficients_int": 75544,
+    "acc_bound_worstcase": 2475458560,
+    "acc_bits_needed": 33,
+    "acc_bits_used_ACC_W": 33,
+    "data_format": "int16 in, product 16x18 -> 34 bit, accumulator ACC_W, round half up, >>16, saturate to int16",
+    "group_delay_samples_exact": 7.0,
+    "group_delay_ms_exact": 68.3,
+    "state_bits": 1440,
+    "pl_latency_clocks": 98,
+    "pl_latency_us_at_250kHz": 392.0,
+    "mults_per_sample": 90,
+    "stable": "always (no feedback)",
+    "init": "all 15 history registers filled with the first sample after reset (no start-up step)",
+    "step_response": {
+      "overshoot_pct": 3.76,
+      "settling_2pct_samples": 12,
+      "rise_10_90_samples": 4
+    },
+    "fixed_point_on_data": {
+      "max_abs_fixed_vs_float_counts": 0.4999847412109375,
+      "clipped": 0,
+      "peak_internal": 663676921,
+      "acc_peak_bits": 31
+    },
+    "data_gyro_median": {
+      "atten_above_25Hz_dB": 38.65,
+      "power_change_below_8Hz_dB": 0.01,
+      "measured_delay_ms": 68.3,
+      "delay_aligned_nrmse_pct": 13.88
+    },
+    "data_accel_median": {
+      "atten_above_25Hz_dB": 47.66,
+      "power_change_below_8Hz_dB": 0.02,
+      "measured_delay_ms": 68.3,
+      "delay_aligned_nrmse_pct": 23.94
+    }
+  },
+  "IIR": {
+    "gain_dB_at_Hz": {
+      "1": -0.0,
+      "2": -0.0,
+      "5": -0.0,
+      "8": -0.14,
+      "10": -0.82,
+      "12": -3.01,
+      "15": -9.26,
+      "20": -20.95,
+      "25": -31.81,
+      "30": -42.58,
+      "40": -68.75,
+      "50": -147.38
+    },
+    "f_-3dB_Hz": 12.0,
+    "passband_0_8Hz_max_dev_dB": 0.135,
+    "stopband_25Hz_to_nyq_min_atten_dB": 31.8,
+    "dc_gain": 0.9999999999999999,
+    "group_delay_samples_0.5_8Hz": [
+      3.39,
+      4.62
+    ],
+    "group_delay_ms_mean_0.5_8Hz": 36.7,
+    "type": "Butterworth low-pass, order 4, 2 cascaded biquads, direct form I",
+    "order": 4,
+    "sections": 2,
+    "coef_format": "signed 18 bit, Q2.16",
+    "coefficients_int_[b0,b1,b2,-a1,-a2]": [
+      [
+        5234,
+        10466,
+        5234,
+        59967,
+        -15365
+      ],
+      [
+        6746,
+        13493,
+        6746,
+        77299,
+        -38748
+      ]
+    ],
+    "coefficients_float_sos": [
+      [
+        0.00822056,
+        0.01644112,
+        0.00822056,
+        1.0,
+        -0.91502175,
+        0.23445422
+      ],
+      [
+        1.0,
+        2.0,
+        1.0,
+        1.0,
+        -1.17949095,
+        0.59124914
+      ]
+    ],
+    "coefficients_quantized_sos": [
+      [
+        0.0798645,
+        0.15969849,
+        0.0798645,
+        1.0,
+        -0.9150238,
+        0.23445129
+      ],
+      [
+        0.10293579,
+        0.20588684,
+        0.10293579,
+        1.0,
+        -1.17948914,
+        0.59124756
+      ]
+    ],
+    "dc_gain_exact_per_section": [
+      true,
+      true
+    ],
+    "pole_radius_float": [
+      0.4842,
+      0.4842,
+      0.76893,
+      0.76893
+    ],
+    "pole_radius_quantized": [
+      0.4842,
+      0.4842,
+      0.76893,
+      0.76893
+    ],
+    "pole_angle_Hz_quantized": [
+      5.44,
+      5.44,
+      11.361,
+      11.361
+    ],
+    "max_pole_radius": 0.76893,
+    "stable": true,
+    "max_freq_resp_diff_float_vs_quant_dB_0_25Hz": 0.0006,
+    "internal_format": "signed 25 bit, Q17.8 (int16 << 8)",
+    "accumulator_bits": 48,
+    "worst_case_section_output_L1_bound_counts": [
+      32833,
+      44477
+    ],
+    "internal_register_limit_counts": 65536,
+    "overflow_possible": false,
+    "impulse_response_below_1pct_after_samples": 20,
+    "impulse_response_below_half_LSB_after_samples": 39,
+    "state_bits": 1200,
+    "pl_latency_clocks": 74,
+    "pl_latency_us_at_250kHz": 296.0,
+    "mults_per_sample": 60,
+    "init": "x1,x2,y1,y2 of every section set to the first sample after reset (steady state, no gravity step)",
+    "step_response": {
+      "overshoot_pct": 12.65,
+      "settling_2pct_samples": 14,
+      "rise_10_90_samples": 3
+    },
+    "fixed_point_on_data": {
+      "max_abs_fixed_vs_float_counts": 0.5099144709147367,
+      "clipped": 0,
+      "peak_internal": 10759.3671875
+    },
+    "data_gyro_median": {
+      "atten_above_25Hz_dB": 36.62,
+      "power_change_below_8Hz_dB": 0.05,
+      "measured_delay_ms": 37.1,
+      "delay_aligned_nrmse_pct": 19.67
+    },
+    "data_accel_median": {
+      "atten_above_25Hz_dB": 41.37,
+      "power_change_below_8Hz_dB": 0.04,
+      "measured_delay_ms": 37.3,
+      "delay_aligned_nrmse_pct": 26.2
+    }
+  }
+}
