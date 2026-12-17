@@ -1,0 +1,67 @@
+{
+  "source": "C:\\Users\\aless\\FPGAs\\course_project\\DATA\\dataset_raw",
+  "source_format": [
+    "timestamp_us",
+    "btn",
+    "ax",
+    "ay",
+    "az",
+    "gx",
+    "gy",
+    "gz"
+  ],
+  "output_format": [
+    "time",
+    "seq",
+    "gx",
+    "gy",
+    "gz",
+    "ax",
+    "ay",
+    "az"
+  ],
+  "units": "int16 counts; accel +-4 g (8192 counts/g), gyro full scale unconfirmed",
+  "sampling": "timestamps in the source are synthetic (exactly 9615 us = 104.00 Hz); seq is synthetic 0..N-1, sample drops cannot be detected",
+  "ax_gx_swapped": true,
+  "min_samples": 104,
+  "note": "source signals are already low-pass filtered (little energy above 25 Hz); not equivalent to the RAW stream of our recording build",
+  "files_in": 2000,
+  "files_kept": 1990,
+  "files_skipped": 10,
+  "rows_dropped": 1,
+  "kept_per_user_and_label": {
+    "blanka": {
+      "circle": 100,
+      "idle": 100,
+      "square": 100,
+      "stroke": 100,
+      "triangle": 100
+    },
+    "chris": {
+      "circle": 100,
+      "idle": 100,
+      "square": 100,
+      "stroke": 99,
+      "triangle": 98
+    },
+    "igor": {
+      "circle": 100,
+      "idle": 99,
+      "square": 100,
+      "stroke": 99,
+      "triangle": 100
+    },
+    "john": {
+      "circle": 97,
+      "idle": 100,
+      "square": 98,
+      "stroke": 100,
+      "triangle": 100
+    }
+  },
+  "idle_mean_accel_g": {
+    "min": 0.965,
+    "median": 0.992,
+    "max": 1.099
+  }
+}

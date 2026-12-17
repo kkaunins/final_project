@@ -1,4 +1,5 @@
 {
+  "converter": "v2 (column rotation fixed, gyro rescaled)",
   "source": "C:\\Users\\aless\\FPGAs\\course_project\\DATA\\dataset_raw",
   "source_format": [
     "timestamp_us",
@@ -20,15 +21,27 @@
     "ay",
     "az"
   ],
-  "units": "int16 counts; accel +-4 g (8192 counts/g), gyro full scale unconfirmed",
-  "sampling": "timestamps in the source are synthetic (exactly 9615 us = 104.00 Hz); seq is synthetic 0..N-1, sample drops cannot be detected",
-  "ax_gx_swapped": true,
-  "min_samples": 104,
-  "note": "source signals are already low-pass filtered (little energy above 25 Hz); not equivalent to the RAW stream of our recording build",
+  "column_shift": 1,
+  "file_column_to_true_signal": {
+    "ax": "gz",
+    "ay": "ax",
+    "az": "ay",
+    "gx": "az",
+    "gy": "gx",
+    "gz": "gy"
+  },
+  "units": "int16 counts; accel +-4 g (8192 counts/g); gyro rescaled to +-500 dps (= our board)",
+  "sampling": "104 Hz ODR, timestamps synthetic (9615 us); real rate ~102 Hz",
+  "filtering": "none except the IMU anti-aliasing (accel LPF1 52 Hz, gyro LPF 33 Hz)",
+  "still_check": {
+    "files_with_still_part": 1032,
+    "fit_the_shift": 1023
+  },
   "files_in": 2000,
   "files_kept": 1990,
   "files_skipped": 10,
   "rows_dropped": 1,
+  "glitches_256_total": 0,
   "kept_per_user_and_label": {
     "blanka": {
       "circle": 100,
